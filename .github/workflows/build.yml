@@ -15,6 +15,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
+      - run: sudo apt-get update -y && sudo apt-get install -y imagemagick fonts-dejavu-core
       - run: mkdir -p www && cp index.html www/index.html
       - run: npm install
       - run: npx cap add android
@@ -34,6 +35,9 @@ jobs:
             convert fg.png -resize ${b}x${b} $R/mipmap-$n/ic_launcher_foreground.png
           done
           echo '<?xml version="1.0" encoding="utf-8"?><resources><color name="ic_launcher_background">#0a0b12</color></resources>' > $R/values/ic_launcher_background.xml
+      - name: Dark status bar
+        continue-on-error: true
+        run: sed -i 's|<style name="AppTheme.NoActionBar"[^>]*>|&<item name="android:statusBarColor">#0a0b12</item><item name="android:navigationBarColor">#0a0b12</item>|' android/app/src/main/res/values/styles.xml
       - run: chmod +x android/gradlew && cd android && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
         with:

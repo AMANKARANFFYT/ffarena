@@ -50,7 +50,7 @@ nav .on{color:var(--gold);background:var(--s2)}
 .login{padding:70px 22px 20px}.logo{width:64px;height:64px;border-radius:20px;background:linear-gradient(135deg,var(--vio),var(--gold));display:grid;place-items:center;font-size:30px;margin-bottom:18px;box-shadow:0 12px 30px rgba(124,92,255,.4)}
 .empty{text-align:center;padding:34px 18px;color:var(--mu)}
 .rk{display:flex;align-items:center;gap:12px}.rk .n{width:30px;height:30px;border-radius:50%;background:var(--s2);display:grid;place-items:center;font-weight:800}
-.rk:nth-child(1) .n{background:var(--gold);color:#1a1405}
+.lb{font-size:12px;color:var(--mu);margin:8px 4px 0;letter-spacing:.3px}.rk .n{font-size:15px}
 
 #splash{position:fixed;inset:0;z-index:99;background:radial-gradient(500px 400px at 50% 40%,rgba(124,92,255,.35),var(--bg));display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .5s}
 #splash .logo{width:92px;height:92px;font-size:44px;border-radius:28px;animation:pop .8s cubic-bezier(.2,1.4,.4,1)}
@@ -67,18 +67,36 @@ nav .on{color:var(--gold);background:var(--s2)}
 .qs b{display:block;font-size:20px;background:linear-gradient(135deg,var(--gold),#fff);-webkit-background-clip:text;color:transparent}
 .cp{background:var(--s2);border:0;border-radius:8px;padding:4px 10px;font-size:12px;margin-left:8px}
 .card{box-shadow:0 10px 30px rgba(0,0,0,.25)}nav{box-shadow:0 12px 36px rgba(0,0,0,.5)}nav .on{box-shadow:inset 0 0 0 1px rgba(245,196,81,.35)}
+
+textarea{width:100%;padding:14px;border-radius:14px;border:1px solid var(--ln);background:var(--s1);margin:6px 0;outline:none;font:inherit;color:var(--tx);min-height:80px}
+.sheet>div{max-height:88vh;overflow:auto}
+.gt{position:relative}.bdg{position:absolute;top:10px;right:10px;font-style:normal;font-size:11px;font-weight:800;background:var(--gold);color:#1a1405;border-radius:99px;min-width:22px;text-align:center;padding:2px 7px}
+.ann{display:flex;gap:10px;align-items:center;margin:0 18px 12px;padding:12px 14px;border-radius:16px;background:linear-gradient(90deg,rgba(245,196,81,.18),rgba(245,196,81,.05));border:1px solid rgba(245,196,81,.3)}
+.bell{position:relative;width:42px;height:42px;border-radius:50%;background:var(--s2);display:grid;place-items:center;font-size:18px}
+.bell i{position:absolute;top:9px;right:10px;width:9px;height:9px;border-radius:50%;background:var(--bad);border:2px solid var(--bg)}
+.fab{position:fixed;right:16px;z-index:6;width:52px;height:52px;border-radius:50%;border:0;font-size:22px;box-shadow:0 10px 26px rgba(0,0,0,.5)}
+.fab.sup{bottom:calc(92px + env(safe-area-inset-bottom));background:#25d366}.fab.tr{bottom:calc(154px + env(safe-area-inset-bottom));background:linear-gradient(135deg,var(--vio),#a58bff)}
+.sup2{display:flex;gap:12px;align-items:center;background:linear-gradient(120deg,rgba(124,92,255,.35),rgba(124,92,255,.08))}
+.rules{margin-top:10px;border-radius:14px;overflow:hidden;border:1px solid var(--ln)}
+.rules summary{padding:10px 12px;font-weight:700;background:linear-gradient(90deg,#3b2a0c,#1b1630);cursor:pointer;list-style:none}
+.rules ul{margin:0;padding:10px 12px 10px 30px;color:var(--mu);font-size:13px}
+html{color-scheme:dark;overscroll-behavior:none}body{overscroll-behavior:none;-webkit-user-select:none;user-select:none;padding-bottom:120px!important;overflow-wrap:break-word}.stats{gap:6px}.stats div{padding:9px 4px}.stats b{font-size:13.5px}
+input,textarea{-webkit-user-select:text;user-select:text}.fab{display:none}
+.tic{font-size:22px;line-height:1}.bell:active{transform:scale(.92)}
+nav button{font-weight:600}
+.seg{display:flex;gap:6px;padding:4px;border-radius:14px;background:var(--s1);border:1px solid var(--ln);margin:0 0 8px}.seg button{flex:1;padding:10px;border:0;border-radius:10px;background:none;color:var(--mu);font-weight:700}.seg .on{background:var(--s2);color:var(--gold)}
 </style></head><body>
-<div id="app"></div><nav id="nav" style="display:none"></nav><div id="toast"></div><div id="sheet"></div><div id="splash"><div class="logo">🔥</div><h1>FF Arena</h1><p>Compete · Win · Repeat</p></div>
+<div id="app"></div><nav id="nav" style="display:none"></nav><div id="toast"></div><div id="sheet"></div><div id="fab"></div><div id="splash"><div class="logo">🔥</div><h1>FF Arena</h1><p>Compete · Win · Repeat</p></div>
 
 <script>setTimeout(function(){var e=document.getElementById("splash");if(e){e.style.opacity=0;setTimeout(function(){e.remove()},500)}},1500)</script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script>
 // ===== APNI FIREBASE CONFIG AUR ADMIN EMAIL YAHAN DAALO =====
 const firebaseConfig={apiKey:"YOUR_KEY",authDomain:"YOUR.firebaseapp.com",projectId:"YOUR_ID",appId:"YOUR_APP_ID"};
-const ADMIN_EMAIL="admin@example.com";
+const ADMIN_EMAIL="amankaranytff@gmail.com"; // sirf is email ko Admin panel milega (password code me nahi hai)
 const FF_PACKAGE="com.dts.freefireth"; // India: com.dts.freefiremax = MAX
+if(firebaseConfig.apiKey!=="YOUR_KEY"){["app","auth","firestore"].forEach(function(k){document.write('<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-'+k+'-compat.js"><\/script>')})}
+</script>
+<script>
 
 
 // ===== BUILT-IN DEMO MODE: Firebase config na ho to app is phone me hi chalta hai =====
@@ -90,6 +108,7 @@ if(!D){const t=Date.now(),h=36e5;D={users:{},matches:{},joins:{},players:{}};
  [["Solo Full Map #1001","Full Map","Solo",48,"50 Diamonds",8,2],["CS 1v1 Round 01","CS 1v1","Solo",2,"Elite Pass",0,5],["LW 1v1 Showdown","LW 1v1","Solo",2,"Sponsor gift",0,9],["Duo Full Map #1002","Full Map","Duo",48,"100 Diamonds",5,26]]
  .forEach((a,i)=>{D.matches["demo"+i]={title:a[0],game:a[1],type:a[2],slots:a[3],prize:a[4],perKill:a[5]?String(a[5]):"",time:t+a[6]*h,map:"Bermuda",status:"upcoming",joined:0}});
  D.players.a={name:"ShadowKing",wins:7};D.players.b={name:"NightFury",wins:5};D.players.c={name:"BlazeOP",wins:3}}
+D.notices=D.notices||{};D.settings=D.settings||{};if(!Object.keys(D.notices).length)D.notices.n0={title:"Welcome to FF Arena",text:"Join a match, get the room ID and play fair.",at:Date.now()};
 const L=[],save=()=>{try{localStorage.setItem("ffa",JSON.stringify(D))}catch(e){}L.slice().forEach(f=>f())};
 let uid=ls0("ffa_uid"),cb=null;function ls0(k){try{return localStorage.getItem(k)||null}catch(e){return null}}
 const user=()=>uid&&D.users[uid]?{uid,email:D.users[uid].email}:null;
@@ -112,8 +131,9 @@ class Q{constructor(c,w=[],o=null,l=0){this.c=c;this.w=w;this.o=o;this.l=l}
  doc(id){return new R(this.c,id)}}
 const A={onAuthStateChanged(f){cb=f;setTimeout(()=>f(user()),0)},
  signInWithEmailAndPassword(e,p){const k=Object.keys(D.users).find(k=>D.users[k].email===e&&D.users[k].pw===p);if(!k)return Promise.reject(Error("Wrong email or password"));uid=k;try{localStorage.setItem("ffa_uid",k)}catch(x){}cb&&cb(user());return Promise.resolve()},
- createUserWithEmailAndPassword(e,p){if(!e||p.length<6)return Promise.reject(Error("Enter email and 6+ char password"));if(Object.values(D.users).some(u=>u.email===e))return Promise.reject(Error("Email already registered"));
+ createUserWithEmailAndPassword(e,p){if(!e||p.length<6)return Promise.reject(Error("Enter valid ID and 6+ char password"));if(Object.values(D.users).some(u=>u.email===e))return Promise.reject(Error("Email already registered"));
   const k="u"+Date.now();D.users[k]={email:e,pw:p};save();return A.signInWithEmailAndPassword(e,p)},
+ changePassword(o,n){const u=D.users[uid];if(!u||u.pw!==o)return Promise.reject(Error("Current password is wrong"));if(n.length<6)return Promise.reject(Error("New password needs 6+ characters"));u.pw=n;save();return Promise.resolve()},
  signOut(){uid=null;try{localStorage.removeItem("ffa_uid")}catch(x){}cb&&cb(null);return Promise.resolve()}};
 const F=()=>({collection:c=>new Q(c),runTransaction:fn=>fn({get:r=>r.get(),update:(r,o)=>r.update(o),set:(r,d)=>r.set(d)})});
 F.FieldValue={increment:n=>({__inc:n})};
@@ -122,49 +142,62 @@ window.firebase={initializeApp(){},auth:()=>A,firestore:F};
 
 firebase.initializeApp(firebaseConfig);
 const auth=firebase.auth(),db=firebase.firestore();
-const GAMES=[["Full Map","Battle royale"],["CS 1v1","Clash squad"],["LW 1v1","Lone wolf"],["CS 2v2","Clash squad"],["LW 2v2","Lone wolf"],["BR Survival","Survival"]];
+const GAMES=[["Full Map","Battle royale"],["CS 1v1","Clash squad"],["LW 1v1","Lone wolf"],["FF Squad","Squad match"],["CS 1v1 Head","Headshot only"],["LW Head","Headshot only"],["BR Survival","Survival"],["CS 2v2","Clash squad"],["LW 2v2","Lone wolf"],["Sunday Special","Weekend event"],["CS 2v2 Head","Headshot only"],["CS 4v4","Clash squad"]];
+const defRules=g=>/CS|LW/.test(g)?["Zone pack: not allowed","Double vector: not allowed","Unlimited ammo: yes","Character skill: yes","Max rounds: 8"]:["Minimum level 40","Record your gameplay","Teaming or glitch = disqualification","Join the room on time"];
 let me=null,game=null,tab="upcoming",view="home",matches=[],joins={},mode="login",unsubs=[];
 const $=s=>document.querySelector(s),app=$("#app");
-const isAdmin=()=>me&&(window.LOCAL||me.email===ADMIN_EMAIL);
+const isAdmin=()=>!!me&&me.email===ADMIN_EMAIL;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k)||"";localStorage.setItem(k,v)}catch(e){return""}};
 function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),2400)}
 
-auth.onAuthStateChanged(u=>{unsubs.forEach(f=>f());unsubs=[];me=u;if(u)listen();render()});
+let notices=[],settings={},mtab="upcoming",idType="email";
+auth.onAuthStateChanged(u=>{unsubs.forEach(f=>f());unsubs=[];me=u;view="home";game=null;mtab="upcoming";if(!u)mode="login";if(u)listen();render()});
+function rr(){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)&&app.contains(a))return;render()}
 function listen(){
- unsubs.push(db.collection("matches").orderBy("time").onSnapshot(s=>{matches=s.docs.map(d=>({id:d.id,...d.data()}));render()},e=>toast("Load failed: "+e.code)));
- unsubs.push(db.collection("joins").where("uid","==",me.uid).onSnapshot(s=>{joins={};s.docs.forEach(d=>joins[d.data().matchId]=d.data());render()}));
+ unsubs.push(db.collection("notices").orderBy("at","desc").onSnapshot(s=>{notices=s.docs.map(d=>d.data());rr()}));
+ unsubs.push(db.collection("settings").onSnapshot(s=>{settings={};s.docs.forEach(d=>settings[d.id]=d.data());rr()}));
+ unsubs.push(db.collection("matches").orderBy("time").onSnapshot(s=>{matches=s.docs.map(d=>({id:d.id,...d.data()}));rr()},e=>toast("Load failed: "+e.code)));
+ unsubs.push(db.collection("joins").where("uid","==",me.uid).onSnapshot(s=>{joins={};s.docs.forEach(d=>joins[d.data().matchId]=d.data());rr()}));
 }
 const ICON={home:'<path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',mine:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 11h18"/>',board:'<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/>',me:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',admin:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>'};
 function render(){
  const nav=$("#nav");
  if(!me){nav.style.display="none";return app.innerHTML=`<div class="login"><div class="logo">🔥</div><h1>FF Arena</h1><p class="mu">Free Fire custom matches. Free entry, real rooms.</p><br>
- <input id="em" type="email" placeholder="Email" autocomplete="email"><input id="pw" type="password" placeholder="Password (min 6)" autocomplete="current-password">
+ <div class="seg"><button class="${idType=='email'?'on':''}" onclick="idType='email';render()">Email</button><button class="${idType=='phone'?'on':''}" onclick="idType='phone';render()">Phone number</button></div><input id="em" type="${idType=='phone'?'tel':'email'}" inputmode="${idType=='phone'?'numeric':'email'}" placeholder="${idType=='phone'?'10-digit mobile number':'Email'}" autocomplete="username"><input id="pw" type="password" placeholder="Password (min 6)" autocomplete="current-password"><div class="mu sm" style="text-align:right;margin:0 4px 6px" onclick="const p=$('#pw');p.type=p.type=='password'?'text':'password'">Show / hide password</div>
  <button class="btn" onclick="authGo()">${mode=="login"?"Login":"Create account"}</button>
  <button class="btn g" onclick="mode=mode=='login'?'reg':'login';render()">${mode=="login"?"New here? Register":"Have an account? Login"}</button></div>`}
  nav.style.display="flex";
- const it=[["home","Home"],["mine","My matches"],["board","Ranks"],["me","Profile"]];if(isAdmin())it.push(["admin","Admin"]);
+ const it=[["home","Home"],["mine","Matches"],["board","Ranks"],["me","Profile"]];if(isAdmin())it.push(["admin","Admin"]);
  nav.innerHTML=it.map(([k,l])=>`<button class="${view==k?"on":""}" onclick="view='${k}';game=null;render();scrollTo(0,0)"><svg viewBox="0 0 24 24">${ICON[k]}</svg>${l}</button>`).join("");
  ({home:homeV,mine:mineV,board:boardV,me:meV,admin:adminV})[view]();
 }
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&!me&&$("#pw"))authGo()});
+function normId(){const v=$("#em").value.trim();
+ if(idType=="phone"){const d=v.replace(/\D/g,"").replace(/^91(?=\d{10}$)/,"");if(!/^[6-9]\d{9}$/.test(d))throw Error("Enter a valid 10-digit mobile number");return d+"@phone.ffarena"}
+ if(!/^\S+@\S+\.\S+$/.test(v))throw Error("Enter a valid email");return v.toLowerCase()}
+const idLabel=e=>/@phone\.ffarena$/.test(e)?"+91 "+e.split("@")[0]:e;
 async function authGo(){
- try{const e=$("#em").value.trim(),p=$("#pw").value;mode=="login"?await auth.signInWithEmailAndPassword(e,p):await auth.createUserWithEmailAndPassword(e,p)}catch(x){toast(x.message.replace("Firebase: ","").slice(0,70))}
+ try{const e=normId(),p=$("#pw").value;if(p.length<6)throw Error("Password needs 6+ characters");mode=="login"?await auth.signInWithEmailAndPassword(e,p):await auth.createUserWithEmailAndPassword(e,p)}catch(x){toast(String(x.message).replace("Firebase: ","").slice(0,70))}
 }
-function top(){const n=(ls("ffname")||me.email).trim();return `<div class="top"><div><div class="mu sm">Welcome back</div><h1>${esc(n.split("@")[0])}</h1></div><div class="av">${esc(n[0].toUpperCase())}</div></div>`}
+function hdr(){const n=(ls("ffname")||me.email).trim();return `<div class="top"><div><div class="mu sm">Welcome back</div><h1>${esc(n.split("@")[0])}</h1>${isAdmin()?'<span class="chip f">👑 Owner</span>':""}</div><div class="row" style="gap:10px"><div class="bell" onclick="supportSheet()">🎧</div><div class="bell" onclick="showNotices()">🔔${notices.some(x=>x.at>+ls("seen"))?"<i></i>":""}</div><div class="av">${esc(n[0].toUpperCase())}</div></div></div>`}
 function nextMatch(){return matches.filter(m=>m.status=="upcoming"&&m.time>Date.now()).sort((a,b)=>a.time-b.time)[0]}
+const ic=g=>/Head/.test(g)?"🎯":/Full|BR/.test(g)?"🗺️":/LW/.test(g)?"🐺":/Squad|4v4/.test(g)?"👥":/Sunday/.test(g)?"⭐":"⚔️";
+function openGame(g){game=g;history.pushState({g:1},"");render();scrollTo(0,0)}
 function homeV(){
  if(game)return gameV();
  const n=nextMatch();
- app.innerHTML=top()+`<div class="hero"><div class="sm" style="opacity:.8">${n?"Next match starts in":"No upcoming match"}</div><div class="cd" id="cd">--:--:--</div>
+ app.innerHTML=hdr()+annBar()+`<div class="hero"><div class="sm" style="opacity:.8">${n?"Next match starts in":"No upcoming match"}</div><div class="cd" id="cd">--:--:--</div>
  <div style="font-weight:600">${n?esc(n.title):"Check back soon"}</div>${n?`<div class="sm" style="opacity:.8;margin-top:2px">Prize ${esc(n.prize||"-")} · ${n.joined||0}/${n.slots} joined</div>`:""}</div>
- <div class="qs"><div><b>${matches.filter(m=>m.status=="ongoing").length}</b><span class="mu sm">Live now</span></div><div><b>${matches.filter(m=>m.status=="upcoming").length}</b><span class="mu sm">Upcoming</span></div><div><b>${Object.keys(joins).length}</b><span class="mu sm">Joined</span></div></div><h2>Game modes</h2><div class="grid">${GAMES.map(([g,s],i)=>`<div class="gt c${i}" onclick="game='${g}';render()"><b>${g}</b><span>${s} · ${matches.filter(m=>m.game==g&&m.status=="upcoming").length} upcoming</span></div>`).join("")}</div>`;
+ ${(()=>{const c=t=>matches.filter(m=>joins[m.id]&&m.status==t).length;return `<h2>My matches</h2><div class="qs">${[["upcoming","Upcoming"],["ongoing","Ongoing"],["results","Completed"]].map(([k,l])=>`<div onclick="goMine('${k}')"><b>${c(k)}</b><span class="mu sm">${l}</span></div>`).join("")}</div>`})()}
+ <div class="card sup2" onclick="supportSheet()"><span style="font-size:26px">🎧</span><div><b>Best customer support</b><div class="mu sm">Tap to chat on WhatsApp or Telegram</div></div></div><h2>Game modes</h2><div class="grid">${GAMES.map(([g,s],i)=>`<div class="gt c${i%6}" onclick="openGame('${g}')"><i class="bdg">${matches.filter(m=>m.game==g&&m.status=="upcoming").length}</i><span class="tic">${ic(g)}</span><b>${g}</b><span>${s} · ${matches.filter(m=>m.game==g&&m.status=="upcoming").length} upcoming</span></div>`).join("")}</div>`;
  tick();
 }
 function tick(){clearInterval(window._t);const n=nextMatch(),e=$("#cd");if(!n||!e)return;
  const f=()=>{let s=Math.max(0,Math.floor((n.time-Date.now())/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60);const el=$("#cd");if(!el)return clearInterval(window._t);el.textContent=String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")+":"+String(s%60).padStart(2,"0")};f();window._t=setInterval(f,1000)}
 function gameV(){
  const l=matches.filter(m=>m.game==game&&m.status==tab);
- app.innerHTML=`<div class="top"><h1><span class="mu" onclick="game=null;render()">‹ </span>${game}</h1></div>
+ app.innerHTML=`<div class="top"><h1><span class="mu" onclick="game=null;render();scrollTo(0,0)">‹ </span>${game}</h1><div class="bell" onclick="view='board';game=null;render();scrollTo(0,0)">🏆</div></div>
  <div class="tabs">${["upcoming","ongoing","results"].map(t=>`<button class="${tab==t?"on":""}" onclick="tab='${t}';render()">${t}</button>`).join("")}</div>
  ${l.map(card).join("")||'<div class="empty">No matches here yet.</div>'}`;
 }
@@ -172,9 +205,10 @@ function card(m){
  const j=joins[m.id],full=(m.joined||0)>=m.slots,pc=Math.min(100,((m.joined||0)/m.slots)*100);
  return `<div class="card"><div class="row"><b>${esc(m.title)}</b>${m.status=="ongoing"?'<span class="chip live">● LIVE</span>':'<span class="chip f">FREE</span>'}</div>
  <div class="mu sm">${new Date(m.time).toLocaleString([], {dateStyle:"medium",timeStyle:"short"})}</div>
- <div class="stats"><div><span class="mu sm">Prize</span><b>${esc(m.prize||"-")}</b></div><div><span class="mu sm">Per kill</span><b>${esc(m.perKill||"-")}</b></div><div><span class="mu sm">Mode</span><b>${esc(m.type)}</b></div></div>
- <div class="row sm mu"><span>${esc(m.map)}</span><span>${m.joined||0}/${m.slots} spots</span></div><div class="bar" style="margin-top:6px"><i style="width:${pc}%"></i></div>
- ${j&&m.status!="results"?`<div class="room"><div class="sm mu">Room ID</div><code>${esc(m.roomId||"Shared before start")}</code>${m.roomId?`<button class="cp" onclick="cpy('${esc(m.roomId)}')">Copy</button>`:""}<div class="sm mu" style="margin-top:6px">Password</div><code>${esc(m.roomPass||"-")}</code>${m.roomPass?`<button class="cp" onclick="cpy('${esc(m.roomPass)}')">Copy</button>`:""}
+ <div class="stats"><div><span class="mu sm">Prize</span><b>${esc(m.prize||"-")}</b></div><div><span class="mu sm">Per kill</span><b>${esc(m.perKill||"-")}</b></div><div><span class="mu sm">Version</span><b>${esc(m.version||"TPP")}</b></div></div>
+ <div class="row sm mu"><span>${esc(m.type)} · ${esc(m.map)}</span><span>${m.joined||0}/${m.slots} spots</span></div><div class="bar" style="margin-top:6px"><i style="width:${pc}%"></i></div>
+ <details class="rules"><summary>📜 Rules · ${esc(m.game)}</summary><ul>${(m.rules?m.rules.split("\n").filter(Boolean):defRules(m.game)).map(r=>"<li>"+esc(r)+"</li>").join("")}</ul></details>
+ ${j&&m.status!="results"?`<div class="room"><div class="sm mu">Room ID</div><code>${esc(m.roomId||"Shared before start")}</code>${m.roomId?`<button class="cp" onclick="cpy(decodeURIComponent('${encodeURIComponent(m.roomId)}'))">Copy</button>`:""}<div class="sm mu" style="margin-top:6px">Password</div><code>${esc(m.roomPass||"-")}</code>${m.roomPass?`<button class="cp" onclick="cpy(decodeURIComponent('${encodeURIComponent(m.roomPass)}'))">Copy</button>`:""}
   <button class="btn" onclick="openFF()">Open Free Fire</button></div>`:""}
  ${m.status=="upcoming"&&!j?`<button class="btn ${full?"d":""}" ${full?"disabled":""} onclick="joinSheet('${m.id}')">${full?"Match full":"Join match"}</button>`:""}
  ${m.status=="results"?`<div class="sm" style="margin-top:10px">🏆 Winner: <b>${esc(m.result||"Coming soon")}</b></div>`:""}</div>`;
@@ -187,44 +221,63 @@ async function openFF(){
 function cpy(t){try{navigator.clipboard.writeText(t);toast("Copied")}catch(e){toast(t)}}
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("button,.gt")&&navigator.vibrate)navigator.vibrate(8)});
 function joinSheet(id){
- $("#sheet").innerHTML=`<div class="sheet" onclick="if(event.target==this)closeS()"><div><h2 style="margin:0 0 4px">Join match</h2><p class="mu sm" style="margin:0 0 10px">Enter your exact in-game name so the admin can verify you.</p>
- <input id="ffn" placeholder="Free Fire name" value="${esc(ls("ffname"))}"><input id="ffu" placeholder="Free Fire UID" inputmode="numeric" value="${esc(ls("ffuid"))}">
- <button class="btn" onclick="join('${id}')">Confirm join</button><button class="btn g" onclick="closeS()">Cancel</button></div></div>`}
+ const m=matches.find(x=>x.id==id),n={Solo:1,Duo:2,Squad:4}[m.type]||1;let h="";
+ for(let i=0;i<n;i++)h+=`<div class="mu sm" style="margin-top:8px">Player ${i+1}${i?"":" (you)"}</div><input id="ffn${i}" placeholder="Free Fire name" value="${i?"":esc(ls("ffname"))}"><input id="ffu${i}" placeholder="Free Fire UID" inputmode="numeric" value="${i?"":esc(ls("ffuid"))}">`;
+ $("#sheet").innerHTML=`<div class="sheet" onclick="if(event.target==this)closeS()"><div><h2 style="margin:0 0 4px">Join match</h2><p class="mu sm" style="margin:0 0 6px">${n>1?"Enter details of all "+n+" team players.":"Enter your exact in-game name so the admin can verify you."}</p>${h}
+ <button class="btn" onclick="join('${id}',${n})">Confirm join</button><button class="btn g" onclick="closeS()">Cancel</button></div></div>`}
+new MutationObserver(()=>{if($("#sheet").innerHTML)history.pushState({s:1},"")}).observe(document.getElementById("sheet"),{childList:true});
+addEventListener("popstate",()=>{if($("#sheet").innerHTML){$("#sheet").innerHTML="";return}if(game){game=null;render();return}if(me&&view!="home"){view="home";render()}});
 const closeS=()=>$("#sheet").innerHTML="";
-async function join(id){
- const n=$("#ffn").value.trim(),u=$("#ffu").value.trim();if(!n||!u)return toast("Enter name and UID");
- ls("ffname",n);ls("ffuid",u);const ref=db.collection("matches").doc(id);
+async function join(id,n){
+ const team=[];for(let i=0;i<n;i++){const a=$("#ffn"+i).value.trim(),u=$("#ffu"+i).value.trim();if(!a||!u)return toast("Fill name and UID of all players");team.push({n:a,u})}
+ ls("ffname",team[0].n);ls("ffuid",team[0].u);const ref=db.collection("matches").doc(id);
  try{await db.runTransaction(async t=>{const d=await t.get(ref),m=d.data();if((m.joined||0)>=m.slots)throw Error("Match full");
-  t.update(ref,{joined:(m.joined||0)+1});t.set(db.collection("joins").doc(id+"_"+me.uid),{matchId:id,uid:me.uid,ffName:n,ffUid:u,at:Date.now()})});closeS();toast("Joined! Room ID is on your match card")}catch(e){toast(e.message)}
+  t.update(ref,{joined:(m.joined||0)+1});t.set(db.collection("joins").doc(id+"_"+me.uid),{matchId:id,uid:me.uid,ffName:team[0].n,ffUid:team[0].u,team,at:Date.now()})});closeS();toast("Joined! Room ID is on your match card")}catch(e){toast(e.message)}
 }
-function mineV(){const l=matches.filter(m=>joins[m.id]);app.innerHTML=`<div class="top"><h1>My matches</h1></div>${l.map(card).join("")||'<div class="empty">You have not joined any match yet.</div>'}`}
+function goMine(t){view="mine";mtab=t;game=null;render();scrollTo(0,0)}
+function mineV(){
+ const all=matches.filter(m=>joins[m.id]),l=all.filter(m=>m.status==mtab);
+ app.innerHTML=`<div class="top"><h1>My matches</h1></div><div class="tabs">${[["upcoming","Upcoming"],["ongoing","Ongoing"],["results","Completed"]].map(([k,t])=>`<button class="${mtab==k?"on":""}" onclick="mtab='${k}';render()">${t} (${all.filter(m=>m.status==k).length})</button>`).join("")}</div>${l.map(card).join("")||'<div class="empty">Nothing here yet.</div>'}`}
+function annBar(){const n=notices[0];return n?`<div class="ann" onclick="showNotices()"><span>📌</span><div><b>${esc(n.title)}</b><div class="mu sm">${esc(n.text)}</div></div></div>`:""}
+function showNotices(){ls("seen",String(Date.now()));$("#sheet").innerHTML=`<div class="sheet" onclick="if(event.target==this)closeS()"><div><h2 style="margin:0 0 8px">Notifications</h2>${notices.map(n=>`<div class="card" style="margin:8px 0"><b>${esc(n.title)}</b><div class="mu sm">${esc(n.text)}</div><div class="mu sm">${new Date(n.at).toLocaleString()}</div></div>`).join("")||'<p class="mu">No notifications.</p>'}<button class="btn g" onclick="closeS();render()">Close</button></div></div>`}
+function supportSheet(){const s=settings.support||{};$("#sheet").innerHTML=`<div class="sheet" onclick="if(event.target==this)closeS()"><div><h2 style="margin:0 0 4px">Support</h2><p class="mu sm" style="margin:0 0 10px">Need help with a match or room? Contact us.</p>${s.wa?`<button class="btn" onclick="openExt('https://wa.me/${esc(s.wa)}')">WhatsApp</button>`:""}${s.tg?`<button class="btn" onclick="openExt(decodeURIComponent('${encodeURIComponent(s.tg)}'))">Telegram</button>`:""}${!s.wa&&!s.tg?'<p class="mu">Support link not set by admin yet.</p>':""}<button class="btn g" onclick="closeS()">Close</button></div></div>`}
+function openExt(u){const P=window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.AppLauncher;if(P)P.openUrl({url:u}).catch(()=>window.open(u,"_blank"));else window.open(u,"_blank")}
+async function viewPlayers(id){const s=await db.collection("joins").where("matchId","==",id).get();
+ $("#sheet").innerHTML=`<div class="sheet" onclick="if(event.target==this)closeS()"><div><h2 style="margin:0 0 8px">Players (${s.docs.length})</h2>${s.docs.map(d=>{const j=d.data();return `<div class="card" style="margin:8px 0">${(j.team||[{n:j.ffName,u:j.ffUid}]).map(p=>`<div>${esc(p.n)} <span class="mu sm">UID ${esc(p.u)}</span></div>`).join("")}</div>`}).join("")||'<p class="mu">No players yet.</p>'}<button class="btn g" onclick="closeS()">Close</button></div></div>`}
+async function postNotice(){const t=$("#nt").value.trim(),x=$("#nx").value.trim();if(!t)return toast("Enter a title");await db.collection("notices").add({title:t,text:x,at:Date.now()});toast("Announcement posted")}
+async function saveSupport(){await db.collection("settings").doc("support").set({wa:$("#sw").value.replace(/\D/g,""),tg:$("#st").value.trim()});toast("Support saved")}
 async function boardV(){
  app.innerHTML=`<div class="top"><h1>Leaderboard</h1></div><div class="empty">Loading…</div>`;
  try{const s=await db.collection("players").orderBy("wins","desc").limit(20).get();
- app.innerHTML=`<div class="top"><h1>Leaderboard</h1></div>${s.docs.map((d,i)=>`<div class="card rk"><div class="n">${i+1}</div><b style="flex:1">${esc(d.data().name)}</b><span class="chip">${d.data().wins||0} wins</span></div>`).join("")||'<div class="empty">No results yet.</div>'}`}catch(e){toast("Could not load")}
+ app.innerHTML=`<div class="top"><h1>Leaderboard</h1></div>${s.docs.filter(d=>(d.data().wins||0)>0).map((d,i)=>`<div class="card rk"><div class="n">${["🥇","🥈","🥉"][i]||i+1}</div><b style="flex:1">${esc(d.data().name)}</b><span class="chip">${d.data().wins||0} wins</span></div>`).join("")||'<div class="empty">No results yet.</div>'}`}catch(e){toast("Could not load")}
 }
 function meV(){
- app.innerHTML=top()+`<div class="card"><div class="mu sm">Email</div><div>${esc(me.email)}</div></div>
+ app.innerHTML=hdr()+`<div class="card"><div class="mu sm">Login ID</div><div>${esc(idLabel(me.email))}</div></div>
  <div class="card"><div class="mu sm">Your Free Fire details</div><input id="pn" placeholder="Free Fire name" value="${esc(ls("ffname"))}"><input id="pu" placeholder="Free Fire UID" value="${esc(ls("ffuid"))}">
  <button class="btn" onclick="ls('ffname',$('#pn').value.trim());ls('ffuid',$('#pu').value.trim());toast('Saved');render()">Save</button></div>
+ <div class="card"><div class="mu sm">Change password</div><input id="cp0" type="password" placeholder="Current password"><input id="cp1" type="password" placeholder="New password (min 6)"><button class="btn" onclick="changePw()">Update password</button></div>
  <div class="pad"><button class="btn g" onclick="auth.signOut()">Log out</button></div>
- ${window.LOCAL?'<div class="card sm mu">Demo mode: matches aur accounts sirf is phone me save hain. Sabke liye live karne ke liye Firebase config daalo.</div>':""}<p class="empty sm">Unofficial tournament app. Not affiliated with Garena. Free Fire is a trademark of Garena.</p>`;
+ ${window.LOCAL?'<div class="card sm mu">Demo mode: matches aur accounts sirf is phone me save hain. Admin panel sirf Owner account ko milta hai. Sabke liye live karne ke liye Firebase config daalo.</div>':""}<p class="empty sm">Unofficial tournament app. Not affiliated with Garena. Free Fire is a trademark of Garena.</p>`;
 }
+async function changePw(){const o=$("#cp0").value,n=$("#cp1").value;
+ try{if(window.LOCAL)await auth.changePassword(o,n);else{if(n.length<6)throw Error("New password needs 6+ characters");await auth.signInWithEmailAndPassword(me.email,o);await auth.currentUser.updatePassword(n)}$("#cp0").value="";$("#cp1").value="";toast("Password updated")}catch(e){toast(String(e.message).replace("Firebase: ","").slice(0,70))}}
 function adminV(){
  app.innerHTML=`<div class="top"><h1>Admin</h1></div><div class="card"><b>Create match</b>
- <input id="t" placeholder="Title"><select id="g">${GAMES.map(g=>`<option>${g[0]}</option>`).join("")}</select><input id="tm" type="datetime-local">
- <input id="pz" placeholder="Prize (sponsor gift / in-game reward)"><input id="pk" placeholder="Per kill reward (optional)"><input id="sl" type="number" placeholder="Slots">
- <select id="ty"><option>Solo</option><option>Duo</option><option>Squad</option></select><input id="mp" value="Bermuda"><button class="btn" onclick="mk()">Create match</button></div>
- <h2>Manage matches</h2>${matches.slice().reverse().map(m=>`<div class="card"><b>${esc(m.title)}</b> <span class="chip">${m.status} · ${m.joined||0}/${m.slots}</span>
+ <div class="lb">Title</div><input id="t" placeholder="Title"><div class="lb">Game mode</div><select id="g">${GAMES.map(g=>`<option>${g[0]}</option>`).join("")}</select><div class="lb">Start date & time</div><input id="tm" type="datetime-local">
+ <div class="lb">Prize</div><input id="pz" placeholder="Prize (sponsor gift / in-game reward)"><div class="lb">Per kill reward</div><input id="pk" placeholder="Per kill reward (optional)"><div class="lb">Total slots</div><input id="sl" type="number" placeholder="Slots">
+ <div class="lb">Team type</div><select id="ty"><option>Solo</option><option>Duo</option><option>Squad</option></select><div class="lb">Map</div><input id="mp" value="Bermuda"><div class="lb">Version</div><select id="vs"><option>TPP</option><option>FPP</option></select><div class="lb">Rules</div><textarea id="rl" placeholder="Rules (one per line, optional)"></textarea><button class="btn" onclick="mk()">Create match</button></div>
+ <div class="card"><b>Post announcement</b><input id="nt" placeholder="Title"><input id="nx" placeholder="Message"><button class="btn" onclick="postNotice()">Post</button></div>
+ <div class="card"><b>Support links</b><input id="sw" placeholder="WhatsApp number with country code" value="${esc((settings.support||{}).wa||"")}"><input id="st" placeholder="Telegram link (https://t.me/...)" value="${esc((settings.support||{}).tg||"")}"><button class="btn" onclick="saveSupport()">Save</button></div><h2>Manage matches</h2>${matches.slice().reverse().map(m=>`<div class="card"><b>${esc(m.title)}</b> <span class="chip">${m.status} · ${m.joined||0}/${m.slots}</span>
  <input placeholder="Room ID" value="${esc(m.roomId||"")}" onchange="up('${m.id}',{roomId:this.value})"><input placeholder="Room password" value="${esc(m.roomPass||"")}" onchange="up('${m.id}',{roomPass:this.value})">
  <select onchange="up('${m.id}',{status:this.value})">${["upcoming","ongoing","results"].map(s=>`<option ${m.status==s?"selected":""}>${s}</option>`).join("")}</select>
  <input placeholder="Winner name" value="${esc(m.result||"")}" onchange="win('${m.id}',this.value)">
- <button class="btn g" onclick="del('${m.id}')">Delete match</button></div>`).join("")}`;
+ <button class="btn g" onclick="viewPlayers('${m.id}')">View players</button><button class="btn g" onclick="del('${m.id}')">Delete match</button></div>`).join("")}`;
 }
 const up=(id,o)=>db.collection("matches").doc(id).update(o).then(()=>toast("Updated"));
 const del=id=>confirm("Delete this match?")&&db.collection("matches").doc(id).delete();
-async function win(id,n){await up(id,{result:n});if(n)await db.collection("players").doc(n.toLowerCase()).set({name:n,wins:firebase.firestore.FieldValue.increment(1)},{merge:true})}
+async function win(id,n){n=n.trim();const m=matches.find(x=>x.id==id)||{},old=(m.result||"").trim();if(n===old)return;await up(id,{result:n});const P=db.collection("players"),inc=k=>firebase.firestore.FieldValue.increment(k);
+ if(old)await P.doc(old.toLowerCase()).set({name:old,wins:inc(-1)},{merge:true});if(n)await P.doc(n.toLowerCase()).set({name:n,wins:inc(1)},{merge:true})}
 async function mk(){
- const v=i=>$("#"+i).value;if(!v("t")||!v("tm")||!v("sl"))return toast("Fill title, time, slots");
- await db.collection("matches").add({title:v("t"),game:v("g"),time:new Date(v("tm")).getTime(),prize:v("pz"),perKill:v("pk"),slots:+v("sl"),type:v("ty"),map:v("mp"),status:"upcoming",joined:0});toast("Match created")}
+ const v=i=>$("#"+i).value;if(!v("t")||!v("tm")||!(+v("sl")>=1))return toast("Fill title, time and slots (1 or more)");
+ await db.collection("matches").add({title:v("t"),game:v("g"),time:new Date(v("tm")).getTime(),prize:v("pz"),perKill:v("pk"),slots:+v("sl"),type:v("ty"),map:v("mp"),version:v("vs"),rules:$("#rl").value.trim(),status:"upcoming",joined:0});toast("Match created")}
 </script></body></html>
