@@ -85,6 +85,45 @@ input,textarea{-webkit-user-select:text;user-select:text}.fab{display:none}
 .tic{font-size:22px;line-height:1}.bell:active{transform:scale(.92)}
 nav button{font-weight:600}
 .seg{display:flex;gap:6px;padding:4px;border-radius:14px;background:var(--s1);border:1px solid var(--ln);margin:0 0 8px}.seg button{flex:1;padding:10px;border:0;border-radius:10px;background:none;color:var(--mu);font-weight:700}.seg .on{background:var(--s2);color:var(--gold)}
+
+/* ===== POSTER TILES + MATCH CARDS ===== */
+.gp{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 14px}
+.pt{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:5/6.2;border:1px solid rgba(255,255,255,.14);box-shadow:0 8px 22px rgba(0,0,0,.45);transition:transform .15s;animation:up .45s both}
+.pt:active{transform:scale(.96)}.pt svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pt .nm{position:absolute;left:0;right:0;bottom:0;padding:16px 4px 7px;text-align:center;font-weight:800;font-size:11.5px;letter-spacing:.4px;text-transform:uppercase;background:linear-gradient(transparent,rgba(0,0,0,.88))}
+.pt .ct{position:absolute;top:6px;right:6px;min-width:24px;padding:2px 7px;border-radius:8px;background:rgba(0,0,0,.65);border:1px solid rgba(255,255,255,.2);font-size:11px;font-weight:800;text-align:center}
+.pt .ct.hot{background:var(--gold);color:#1a1405;border-color:var(--gold)}
+.mc{margin:14px 16px;border-radius:20px;overflow:hidden;background:#fff;color:#1b1d2e;box-shadow:0 12px 30px rgba(0,0,0,.4);animation:up .45s both}
+.mc .ban{position:relative;background:#0b0d1a;line-height:0}.mc .ban svg,.mc .ban img{width:100%;height:auto;display:block;aspect-ratio:600/230;object-fit:cover}
+.mc .ban .live{position:absolute;top:10px;left:10px;line-height:1;background:var(--bad);color:#fff;font-size:11px;font-weight:800;padding:4px 10px;border-radius:99px;animation:pulse 1.4s infinite}
+.mc .mb{padding:14px 14px 12px}
+.mc .hd{display:flex;gap:10px;align-items:center}
+.mc .lg{width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:20px;background:linear-gradient(135deg,#1c2150,#0b0d1a);border:2px solid #2d3470}
+.mc .hd b{font-size:14px;line-height:1.25;display:block;color:#12142a}.mc .hd .d{font-size:11.5px;color:#7a7f98}
+.mc .st{display:grid;grid-template-columns:repeat(3,1fr);margin-top:14px;text-align:center}
+.mc .st span{display:block;font-size:10px;letter-spacing:.8px;color:#8c91a8;font-weight:700}
+.mc .st b{display:block;font-size:16px;margin-top:3px;color:#12142a}
+.mc .st b.fr{color:#12a974}
+.mc .st+.st{margin-top:12px}
+.mc .jr{display:flex;align-items:center;gap:12px;margin-top:14px}
+.mc .jr>div{flex:1}.mc .jr .sp{font-size:11.5px;color:#d23b4b;margin-top:5px}
+.mc .pb{height:5px;border-radius:9px;background:#e6e8f2;overflow:hidden}.mc .pb i{display:block;height:100%;background:linear-gradient(90deg,#6a3df0,#a58bff)}
+.mc .jb{border:2px solid #4b2fd0;background:#fff;color:#4b2fd0;font-weight:800;padding:10px 26px;border-radius:10px;letter-spacing:.5px}
+.mc .jb:active{background:#4b2fd0;color:#fff}.mc .jb.d{border-color:#c9ccd8;color:#fff;background:#b4b8c8}.mc .jb.on{background:#12a974;border-color:#12a974;color:#fff}
+.mc .rules{border-color:#e3e5f0;margin-top:12px}.mc .rules summary{color:#ffd98a}.mc .rules ul{color:#4a4f68}
+.mc .room{margin-top:12px}.mc .room .mu{color:#6a6f88}.mc .room .btn{margin-top:10px}
+.mc .win{margin-top:12px;font-size:13px;padding:10px;border-radius:12px;background:#fff7e0;color:#6a4b00}
+.gh{margin:0 14px 6px;border-radius:20px;overflow:hidden;position:relative;line-height:0;border:1px solid var(--ln)}.gh svg{width:100%;height:auto;display:block}
+.hd2{display:flex;align-items:center;justify-content:space-between;margin:20px 18px 12px}.hd2 h2{margin:0}.hd2 span{font-size:12px;color:var(--mu)}
+
+.pt img,.gh img,.mc .ban img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.gh img{position:static;height:auto;aspect-ratio:600/230}
+.gh .gl,.mc .ban .gl{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;font:900 italic 24px Impact,Arial Black,sans-serif;letter-spacing:.5px;text-transform:uppercase;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;line-height:1.1}
+.gh .gl small,.mc .ban .gl small{display:block;font:800 11px Arial,sans-serif;letter-spacing:3px;color:var(--gold);margin-top:3px;font-style:normal}
+.mc .ban img.ph{position:static;aspect-ratio:600/230}
+.gadm{display:flex;align-items:center;gap:10px;margin:8px 0}.gadm .th{width:46px;height:56px;border-radius:10px;overflow:hidden;flex:none;position:relative;border:1px solid var(--ln)}.gadm .th svg,.gadm .th img{width:100%;height:100%;object-fit:cover;display:block}
+.gadm b{flex:1;font-size:13.5px}.gadm button{border:1px solid var(--ln);background:var(--s2);border-radius:10px;padding:8px 12px;font-size:12px;font-weight:700}.gadm button.x{color:var(--bad)}
+.prv{width:100%;border-radius:12px;margin:6px 0;display:block;max-height:140px;object-fit:cover}
 </style></head><body>
 <div id="app"></div><nav id="nav" style="display:none"></nav><div id="toast"></div><div id="sheet"></div><div id="fab"></div><div id="splash"><div class="logo">🔥</div><h1>FF Arena</h1><p>Compete · Win · Repeat</p></div>
 
@@ -180,6 +219,61 @@ const idLabel=e=>/@phone\.ffarena$/.test(e)?"+91 "+e.split("@")[0]:e;
 async function authGo(){
  try{const e=normId(),p=$("#pw").value;if(p.length<6)throw Error("Password needs 6+ characters");mode=="login"?await auth.signInWithEmailAndPassword(e,p):await auth.createUserWithEmailAndPassword(e,p)}catch(x){toast(String(x.message).replace("Firebase: ","").slice(0,70))}
 }
+
+
+// ===== PHOTO UPLOAD (gallery se photo -> chhoti karke save) =====
+const slug=g=>String(g).toLowerCase().replace(/[^a-z0-9]+/g,"_");
+const gImg=g=>((settings["gi_"+slug(g)]||{}).d)||"";
+function pickImg(w,h,cb){
+ const i=document.createElement("input");i.type="file";i.accept="image/*";
+ i.onchange=()=>{const f=i.files[0];if(!f)return;const r=new FileReader();
+  r.onload=()=>{const im=new Image();im.onload=()=>{const c=document.createElement("canvas");c.width=w;c.height=h;const x=c.getContext("2d"),k=Math.max(w/im.width,h/im.height),dw=im.width*k,dh=im.height*k;x.drawImage(im,(w-dw)/2,(h-dh)/2,dw,dh);cb(c.toDataURL("image/jpeg",.78))};im.onerror=()=>toast("Photo open nahi hui");im.src=r.result};
+  r.readAsDataURL(f)};i.click()}
+let newImg="";
+function pickNew(){pickImg(800,306,d=>{newImg=d;const p=$("#nprv");if(p){p.src=d;p.style.display="block"}toast("Banner photo set")})}
+function setGameImg(g){pickImg(300,372,async d=>{await db.collection("settings").doc("gi_"+slug(g)).set({d});toast(g+" photo saved")})}
+async function clearGameImg(g){await db.collection("settings").doc("gi_"+slug(g)).delete();toast("Photo removed")}
+function setMatchImg(id){pickImg(800,306,d=>up(id,{img:d}))}
+function sparks(t,w,h,n){let o="";for(let i=0;i<n;i++){const x=(i*173+37)%w,y=(i*97+11)%h,r=1+(i%3)*.8;o+=`<circle cx="${x}" cy="${y}" r="${r}" fill="${t.a}" opacity="${.25+(i%4)*.15}"/>`}return o}
+// ===== AUTO-GENERATED POSTER ART (koi image file nahi chahiye) =====
+let _aid=0;
+function theme(g){
+ if(/CS 1v1 Head/.test(g))return{a:"#ff4d4d",b:"#5a0a12",c:"#14030a",k:"HEAD",h:"cap"};
+ if(/CS 2v2 Head/.test(g))return{a:"#ff6b9d",b:"#4d0a2e",c:"#12030c",k:"HEAD",h:"mask"};
+ if(/Head/.test(g))return{a:"#ffd23f",b:"#2a1a00",c:"#0d0a00",k:"HEAD",h:"hat"};
+ if(/LW 1/.test(g))return{a:"#ffc400",b:"#3a2a00",c:"#0d0b00",k:"1V1",h:"hat"};
+ if(/LW/.test(g))return{a:"#ff9f1c",b:"#3d1d00",c:"#100800",k:"2V2",h:"hat"};
+ if(/CS 1v1/.test(g))return{a:"#c77dff",b:"#3a0f6b",c:"#0e0420",k:"1V1",h:"cap"};
+ if(/CS 2v2/.test(g))return{a:"#e056fd",b:"#4a0f6b",c:"#12041c",k:"2V2",h:"hood"};
+ if(/CS 4v4/.test(g))return{a:"#ffb347",b:"#5a2b00",c:"#140a00",k:"4V4",h:"mask"};
+ if(/Full/.test(g))return{a:"#4cc9ff",b:"#0d3a78",c:"#041226",k:"FULL",h:"hair"};
+ if(/BR/.test(g))return{a:"#5ee7ff",b:"#0a3a66",c:"#03101f",k:"BR",h:"mask"};
+ if(/Squad/.test(g))return{a:"#ff4d8d",b:"#5a0f3d",c:"#16040d",k:"SQUAD",h:"cap"};
+ return{a:"#ffe066",b:"#4a3a00",c:"#120d00",k:"SUN",h:"hood"}}
+function man(t,x,y,sc){
+ const dk="#080a16",hd={
+  cap:`<path d="M62 100 Q64 62 100 60 Q136 62 138 100 Z" fill="${dk}" stroke="${t.a}" stroke-width="2"/><path d="M120 98 Q150 98 158 106 Q150 108 120 106Z" fill="${dk}" stroke="${t.a}" stroke-width="2"/>`,
+  hat:`<ellipse cx="100" cy="88" rx="58" ry="10" fill="${dk}" stroke="${t.a}" stroke-width="2"/><path d="M68 88 Q70 50 100 48 Q130 50 132 88Z" fill="${dk}" stroke="${t.a}" stroke-width="2"/><rect x="68" y="78" width="64" height="6" fill="${t.a}"/>`,
+  hood:`<path d="M58 140 Q52 66 100 56 Q148 66 142 140 L128 112 Q100 96 72 112Z" fill="${dk}" stroke="${t.a}" stroke-width="2"/>`,
+  hair:`<path d="M64 108 Q60 60 92 56 L112 50 Q146 58 136 108 Q128 80 100 78 Q78 80 64 108Z" fill="${dk}" stroke="${t.a}" stroke-width="2"/>`,
+  mask:`<path d="M64 104 Q66 62 100 60 Q134 62 136 104 Q120 84 100 84 Q80 84 64 104Z" fill="${dk}" stroke="${t.a}" stroke-width="2"/>`}[t.h];
+ return `<g transform="translate(${x} ${y}) scale(${sc})" filter="url(#gl${_aid})"><path d="M18 250 C18 190 62 168 100 168 C138 168 182 190 182 250Z" fill="${dk}" stroke="${t.a}" stroke-width="2.5"/><path d="M84 168 L100 196 L116 168" fill="none" stroke="${t.a}" stroke-width="2" opacity=".8"/><rect x="88" y="138" width="24" height="34" fill="#0c0f20"/><ellipse cx="100" cy="112" rx="33" ry="38" fill="#0c0f20" stroke="${t.a}" stroke-width="2"/>${hd}<path d="M68 118 Q100 150 132 118 L132 132 Q100 156 68 132Z" fill="${t.a}" opacity=".9"/><rect x="82" y="108" width="12" height="4" rx="2" fill="${t.a}"/><rect x="106" y="108" width="12" height="4" rx="2" fill="${t.a}"/></g>`}
+function defs(t){return `<defs><linearGradient id="bg${_aid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${t.b}"/><stop offset="1" stop-color="${t.c}"/></linearGradient><radialGradient id="rg${_aid}" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="${t.a}" stop-opacity=".55"/><stop offset="1" stop-color="${t.a}" stop-opacity="0"/></radialGradient><filter id="gl${_aid}" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="0" stdDeviation="3.5" flood-color="${t.a}" flood-opacity=".9"/></filter></defs>`}
+function tileArt(g){_aid++;const t=theme(g);
+ return `<svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice">${defs(t)}<rect width="200" height="250" fill="url(#bg${_aid})"/><circle cx="100" cy="120" r="120" fill="url(#rg${_aid})"/>
+ ${[0,1,2,3,4,5].map(i=>`<path d="M${-40+i*48} 250 L${20+i*48} 0" stroke="${t.a}" stroke-opacity=".10" stroke-width="10"/>`).join("")}
+ <text x="100" y="92" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-weight="900" font-style="italic" font-size="${t.k.length>3?46:66}" fill="none" stroke="${t.a}" stroke-opacity=".55" stroke-width="2">${t.k}</text>
+ ${sparks(t,200,250,26)}${man(t,0,0,1)}<rect x="0" y="0" width="200" height="250" fill="none" stroke="${t.a}" stroke-opacity=".35" stroke-width="2"/></svg>`}
+function bannerArt(m){_aid++;const t=theme(m.game),ty=(m.type||"Solo").toUpperCase(),nm=m.game.toUpperCase(),R=["BAN GUN: DOUBLE VECTOR, M79","MIN LEVEL: 40 LVL","RECORD ROOM ENTRY","NO TEAMING / GLITCH"];
+ return `<svg viewBox="0 0 600 230" preserveAspectRatio="xMidYMid slice">${defs(t)}<rect width="600" height="230" fill="url(#bg${_aid})"/><ellipse cx="470" cy="110" rx="190" ry="150" fill="url(#rg${_aid})"/>
+ ${[0,1,2,3,4,5,6,7].map(i=>`<path d="M${i*90-60} 230 L${i*90+20} 0" stroke="${t.a}" stroke-opacity=".08" stroke-width="14"/>`).join("")}
+ <text x="20" y="46" font-family="Impact,Arial Black,sans-serif" font-style="italic" font-weight="900" font-size="30" fill="#fff" opacity=".95">${esc(ty)}</text>
+ <text x="20" y="84" font-family="Impact,Arial Black,sans-serif" font-style="italic" font-weight="900" font-size="${nm.length>9?30:38}" fill="${t.a}">${esc(nm)}</text>
+ <text x="20" y="108" font-family="Arial,sans-serif" font-weight="800" font-size="15" letter-spacing="4" fill="#fff" opacity=".85">TOURNAMENT</text>
+ <g transform="translate(20 120)"><rect width="250" height="96" rx="10" fill="#050712" fill-opacity=".72" stroke="${t.a}" stroke-opacity=".6"/><text x="125" y="17" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" letter-spacing="3" fill="${t.a}">RULES</text>
+ ${R.map((r,i)=>`<circle cx="16" cy="${33+i*17}" r="4" fill="${t.a}"/><text x="28" y="${37+i*17}" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#fff">${r}</text>`).join("")}</g>
+ ${sparks(t,600,230,40)}${man(t,330,-8,1.05)}</svg>`}
+function gameBanner(g){const p=gImg(g);if(p)return `<img src="${p}"><div class="gl">${esc(g)}<small>${esc((GAMES.find(x=>x[0]==g)||["",""])[1]).toUpperCase()}</small></div>`;return bannerArt({game:g,type:(GAMES.find(x=>x[0]==g)||["",""])[1]})}
 function hdr(){const n=(ls("ffname")||me.email).trim();return `<div class="top"><div><div class="mu sm">Welcome back</div><h1>${esc(n.split("@")[0])}</h1>${isAdmin()?'<span class="chip f">👑 Owner</span>':""}</div><div class="row" style="gap:10px"><div class="bell" onclick="supportSheet()">🎧</div><div class="bell" onclick="showNotices()">🔔${notices.some(x=>x.at>+ls("seen"))?"<i></i>":""}</div><div class="av">${esc(n[0].toUpperCase())}</div></div></div>`}
 function nextMatch(){return matches.filter(m=>m.status=="upcoming"&&m.time>Date.now()).sort((a,b)=>a.time-b.time)[0]}
 const ic=g=>/Head/.test(g)?"🎯":/Full|BR/.test(g)?"🗺️":/LW/.test(g)?"🐺":/Squad|4v4/.test(g)?"👥":/Sunday/.test(g)?"⭐":"⚔️";
@@ -190,7 +284,7 @@ function homeV(){
  app.innerHTML=hdr()+annBar()+`<div class="hero"><div class="sm" style="opacity:.8">${n?"Next match starts in":"No upcoming match"}</div><div class="cd" id="cd">--:--:--</div>
  <div style="font-weight:600">${n?esc(n.title):"Check back soon"}</div>${n?`<div class="sm" style="opacity:.8;margin-top:2px">Prize ${esc(n.prize||"-")} · ${n.joined||0}/${n.slots} joined</div>`:""}</div>
  ${(()=>{const c=t=>matches.filter(m=>joins[m.id]&&m.status==t).length;return `<h2>My matches</h2><div class="qs">${[["upcoming","Upcoming"],["ongoing","Ongoing"],["results","Completed"]].map(([k,l])=>`<div onclick="goMine('${k}')"><b>${c(k)}</b><span class="mu sm">${l}</span></div>`).join("")}</div>`})()}
- <div class="card sup2" onclick="supportSheet()"><span style="font-size:26px">🎧</span><div><b>Best customer support</b><div class="mu sm">Tap to chat on WhatsApp or Telegram</div></div></div><h2>Game modes</h2><div class="grid">${GAMES.map(([g,s],i)=>`<div class="gt c${i%6}" onclick="openGame('${g}')"><i class="bdg">${matches.filter(m=>m.game==g&&m.status=="upcoming").length}</i><span class="tic">${ic(g)}</span><b>${g}</b><span>${s} · ${matches.filter(m=>m.game==g&&m.status=="upcoming").length} upcoming</span></div>`).join("")}</div>`;
+ <div class="card sup2" onclick="supportSheet()"><span style="font-size:26px">🎧</span><div><b>Best customer support</b><div class="mu sm">Tap to chat on WhatsApp or Telegram</div></div></div><div class="hd2"><h2>Esport Games</h2><span>${GAMES.length} modes</span></div><div class="gp">${GAMES.map(([g,sub])=>{const c=matches.filter(m=>m.game==g&&m.status=="upcoming").length;return `<div class="pt" onclick="openGame('${g}')">${gImg(g)?`<img src="${gImg(g)}">`:tileArt(g)}<span class="ct ${c?"hot":""}">${c}</span><div class="nm">${g}</div></div>`}).join("")}</div>`;
  tick();
 }
 function tick(){clearInterval(window._t);const n=nextMatch(),e=$("#cd");if(!n||!e)return;
@@ -198,20 +292,22 @@ function tick(){clearInterval(window._t);const n=nextMatch(),e=$("#cd");if(!n||!
 function gameV(){
  const l=matches.filter(m=>m.game==game&&m.status==tab);
  app.innerHTML=`<div class="top"><h1><span class="mu" onclick="game=null;render();scrollTo(0,0)">‹ </span>${game}</h1><div class="bell" onclick="view='board';game=null;render();scrollTo(0,0)">🏆</div></div>
- <div class="tabs">${["upcoming","ongoing","results"].map(t=>`<button class="${tab==t?"on":""}" onclick="tab='${t}';render()">${t}</button>`).join("")}</div>
+ <div class="gh">${gameBanner(game)}</div><div class="tabs" style="margin-top:12px">${["upcoming","ongoing","results"].map(t=>`<button class="${tab==t?"on":""}" onclick="tab='${t}';render()">${t}</button>`).join("")}</div>
  ${l.map(card).join("")||'<div class="empty">No matches here yet.</div>'}`;
 }
 function card(m){
- const j=joins[m.id],full=(m.joined||0)>=m.slots,pc=Math.min(100,((m.joined||0)/m.slots)*100);
- return `<div class="card"><div class="row"><b>${esc(m.title)}</b>${m.status=="ongoing"?'<span class="chip live">● LIVE</span>':'<span class="chip f">FREE</span>'}</div>
- <div class="mu sm">${new Date(m.time).toLocaleString([], {dateStyle:"medium",timeStyle:"short"})}</div>
- <div class="stats"><div><span class="mu sm">Prize</span><b>${esc(m.prize||"-")}</b></div><div><span class="mu sm">Per kill</span><b>${esc(m.perKill||"-")}</b></div><div><span class="mu sm">Version</span><b>${esc(m.version||"TPP")}</b></div></div>
- <div class="row sm mu"><span>${esc(m.type)} · ${esc(m.map)}</span><span>${m.joined||0}/${m.slots} spots</span></div><div class="bar" style="margin-top:6px"><i style="width:${pc}%"></i></div>
+ const j=joins[m.id],full=(m.joined||0)>=m.slots,left=Math.max(0,m.slots-(m.joined||0)),pc=Math.min(100,((m.joined||0)/m.slots)*100),code="#"+String(m.id).replace(/\W/g,"").slice(-5).toUpperCase();
+ const pic=m.img||gImg(m.game),ban=pic?`<img class="ph" src="${esc(pic)}" onerror="this.outerHTML=bannerArt(matches.find(x=>x.id=='${m.id}'))"><div class="gl">${esc((m.type||"Solo"))} ${esc(m.game)}<small>TOURNAMENT</small></div>`:bannerArt(m);
+ return `<div class="mc"><div class="ban">${ban}${m.status=="ongoing"?'<span class="live">● LIVE</span>':""}</div><div class="mb">
+ <div class="hd"><div class="lg">🔥</div><div><b>${esc(m.title)} | ${code}</b><div class="d">${new Date(m.time).toLocaleString([], {dateStyle:"medium",timeStyle:"short"})}</div></div></div>
+ <div class="st"><div><span>PRIZE POOL</span><b>🏆 ${esc(m.prize||"-")}</b></div><div><span>PER KILL</span><b>💀 ${esc(m.perKill||"-")}</b></div><div><span>ENTRY FEE</span><b class="fr">FREE</b></div></div>
+ <div class="st"><div><span>TYPE</span><b>${esc(m.type)}</b></div><div><span>VERSION</span><b>${esc(m.version||"TPP")}</b></div><div><span>MAP</span><b>${esc(m.map)}</b></div></div>
+ <div class="jr"><div><div class="pb"><i style="width:${pc}%"></i></div><div class="sp" style="${full?"":"color:#6a6f88"}">${full?"No spots left! Match is full.":"Only "+left+" spots left · "+(m.joined||0)+"/"+m.slots}</div></div>
+ ${m.status=="upcoming"?(j?'<button class="jb on" disabled>JOINED ✓</button>':`<button class="jb ${full?"d":""}" ${full?"disabled":""} onclick="joinSheet('${m.id}')">${full?"FULL":"JOIN"}</button>`):""}</div>
  <details class="rules"><summary>📜 Rules · ${esc(m.game)}</summary><ul>${(m.rules?m.rules.split("\n").filter(Boolean):defRules(m.game)).map(r=>"<li>"+esc(r)+"</li>").join("")}</ul></details>
  ${j&&m.status!="results"?`<div class="room"><div class="sm mu">Room ID</div><code>${esc(m.roomId||"Shared before start")}</code>${m.roomId?`<button class="cp" onclick="cpy(decodeURIComponent('${encodeURIComponent(m.roomId)}'))">Copy</button>`:""}<div class="sm mu" style="margin-top:6px">Password</div><code>${esc(m.roomPass||"-")}</code>${m.roomPass?`<button class="cp" onclick="cpy(decodeURIComponent('${encodeURIComponent(m.roomPass)}'))">Copy</button>`:""}
   <button class="btn" onclick="openFF()">Open Free Fire</button></div>`:""}
- ${m.status=="upcoming"&&!j?`<button class="btn ${full?"d":""}" ${full?"disabled":""} onclick="joinSheet('${m.id}')">${full?"Match full":"Join match"}</button>`:""}
- ${m.status=="results"?`<div class="sm" style="margin-top:10px">🏆 Winner: <b>${esc(m.result||"Coming soon")}</b></div>`:""}</div>`;
+ ${m.status=="results"?`<div class="win">🏆 Winner: <b>${esc(m.result||"Coming soon")}</b></div>`:""}</div></div>`;
 }
 async function openFF(){
  const P=window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.AppLauncher;
@@ -265,13 +361,14 @@ function adminV(){
  app.innerHTML=`<div class="top"><h1>Admin</h1></div><div class="card"><b>Create match</b>
  <div class="lb">Title</div><input id="t" placeholder="Title"><div class="lb">Game mode</div><select id="g">${GAMES.map(g=>`<option>${g[0]}</option>`).join("")}</select><div class="lb">Start date & time</div><input id="tm" type="datetime-local">
  <div class="lb">Prize</div><input id="pz" placeholder="Prize (sponsor gift / in-game reward)"><div class="lb">Per kill reward</div><input id="pk" placeholder="Per kill reward (optional)"><div class="lb">Total slots</div><input id="sl" type="number" placeholder="Slots">
- <div class="lb">Team type</div><select id="ty"><option>Solo</option><option>Duo</option><option>Squad</option></select><div class="lb">Map</div><input id="mp" value="Bermuda"><div class="lb">Version</div><select id="vs"><option>TPP</option><option>FPP</option></select><div class="lb">Rules</div><textarea id="rl" placeholder="Rules (one per line, optional)"></textarea><button class="btn" onclick="mk()">Create match</button></div>
+ <div class="lb">Team type</div><select id="ty"><option>Solo</option><option>Duo</option><option>Squad</option></select><div class="lb">Map</div><input id="mp" value="Bermuda"><div class="lb">Version</div><select id="vs"><option>TPP</option><option>FPP</option></select><div class="lb">Banner photo (optional - khali chhodo to game ki photo / auto poster lagega)</div><button class="btn g" onclick="pickNew()">📷 Gallery se photo chuno</button><img id="nprv" class="prv" style="display:none"><input id="im" placeholder="ya photo ka link (optional)"><div class="lb">Rules</div><textarea id="rl" placeholder="Rules (one per line, optional)"></textarea><button class="btn" onclick="mk()">Create match</button></div>
+ <div class="card"><b>Game mode photos</b><div class="mu sm">Har mode ki apni photo lagao. Ye home tile, game page aur match banner me dikhegi.</div>${GAMES.map(([g])=>`<div class="gadm"><div class="th">${gImg(g)?`<img src="${gImg(g)}">`:tileArt(g)}</div><b>${g}</b><button onclick="setGameImg('${g}')">📷 Photo</button>${gImg(g)?`<button class="x" onclick="clearGameImg('${g}')">✕</button>`:""}</div>`).join("")}</div>
  <div class="card"><b>Post announcement</b><input id="nt" placeholder="Title"><input id="nx" placeholder="Message"><button class="btn" onclick="postNotice()">Post</button></div>
  <div class="card"><b>Support links</b><input id="sw" placeholder="WhatsApp number with country code" value="${esc((settings.support||{}).wa||"")}"><input id="st" placeholder="Telegram link (https://t.me/...)" value="${esc((settings.support||{}).tg||"")}"><button class="btn" onclick="saveSupport()">Save</button></div><h2>Manage matches</h2>${matches.slice().reverse().map(m=>`<div class="card"><b>${esc(m.title)}</b> <span class="chip">${m.status} · ${m.joined||0}/${m.slots}</span>
  <input placeholder="Room ID" value="${esc(m.roomId||"")}" onchange="up('${m.id}',{roomId:this.value})"><input placeholder="Room password" value="${esc(m.roomPass||"")}" onchange="up('${m.id}',{roomPass:this.value})">
  <select onchange="up('${m.id}',{status:this.value})">${["upcoming","ongoing","results"].map(s=>`<option ${m.status==s?"selected":""}>${s}</option>`).join("")}</select>
  <input placeholder="Winner name" value="${esc(m.result||"")}" onchange="win('${m.id}',this.value)">
- <button class="btn g" onclick="viewPlayers('${m.id}')">View players</button><button class="btn g" onclick="del('${m.id}')">Delete match</button></div>`).join("")}`;
+ <button class="btn g" onclick="setMatchImg('${m.id}')">📷 Change banner photo</button><button class="btn g" onclick="viewPlayers('${m.id}')">View players</button><button class="btn g" onclick="del('${m.id}')">Delete match</button></div>`).join("")}`;
 }
 const up=(id,o)=>db.collection("matches").doc(id).update(o).then(()=>toast("Updated"));
 const del=id=>confirm("Delete this match?")&&db.collection("matches").doc(id).delete();
@@ -279,5 +376,5 @@ async function win(id,n){n=n.trim();const m=matches.find(x=>x.id==id)||{},old=(m
  if(old)await P.doc(old.toLowerCase()).set({name:old,wins:inc(-1)},{merge:true});if(n)await P.doc(n.toLowerCase()).set({name:n,wins:inc(1)},{merge:true})}
 async function mk(){
  const v=i=>$("#"+i).value;if(!v("t")||!v("tm")||!(+v("sl")>=1))return toast("Fill title, time and slots (1 or more)");
- await db.collection("matches").add({title:v("t"),game:v("g"),time:new Date(v("tm")).getTime(),prize:v("pz"),perKill:v("pk"),slots:+v("sl"),type:v("ty"),map:v("mp"),version:v("vs"),rules:$("#rl").value.trim(),status:"upcoming",joined:0});toast("Match created")}
+ await db.collection("matches").add({title:v("t"),game:v("g"),time:new Date(v("tm")).getTime(),prize:v("pz"),perKill:v("pk"),slots:+v("sl"),type:v("ty"),map:v("mp"),version:v("vs"),rules:$("#rl").value.trim(),img:newImg||v("im").trim(),status:"upcoming",joined:0});newImg="";toast("Match created")}
 </script></body></html>
