@@ -124,6 +124,80 @@ nav button{font-weight:600}
 .gadm{display:flex;align-items:center;gap:10px;margin:8px 0}.gadm .th{width:46px;height:56px;border-radius:10px;overflow:hidden;flex:none;position:relative;border:1px solid var(--ln)}.gadm .th svg,.gadm .th img{width:100%;height:100%;object-fit:cover;display:block}
 .gadm b{flex:1;font-size:13.5px}.gadm button{border:1px solid var(--ln);background:var(--s2);border-radius:10px;padding:8px 12px;font-size:12px;font-weight:700}.gadm button.x{color:var(--bad)}
 .prv{width:100%;border-radius:12px;margin:6px 0;display:block;max-height:140px;object-fit:cover}
+
+/* ===== PURPLE THEME (Play / Account layout) ===== */
+:root{--bg:#07021a;--s1:#16053a;--s2:#240a58;--ln:rgba(150,100,255,.2);--gold:#ff7a1a;--vio:#6a1bff;--mu:#9d93c4}
+body{background:#07021a!important}
+.btn{background:linear-gradient(135deg,#5b0fff,#8f4dff);color:#fff;box-shadow:0 8px 22px rgba(91,15,255,.35)}
+.btn.g{background:var(--s2);box-shadow:none}
+nav{left:0;right:0;bottom:0;border-radius:0;padding:6px 6px calc(6px + env(safe-area-inset-bottom));background:#0b0224;border:0;border-top:1px solid var(--ln);box-shadow:none}
+nav .on{background:none;box-shadow:none;color:#ff7a1a}
+.sheet>div{background:#14043a}
+.tb{display:flex;align-items:center;justify-content:space-between;padding:16px 16px 10px;gap:10px}
+.av2{width:46px;height:46px;border-radius:50%;flex:none;display:grid;place-items:center;font:900 20px Impact,Arial Black,sans-serif;color:#fff;background:radial-gradient(circle at 30% 25%,#b06bff,#4a0fd6 60%,#1a0450);border:2px solid #8f4dff;box-shadow:0 0 16px rgba(143,77,255,.6)}
+.wl{text-align:center;line-height:1.25;flex:1;min-width:0}.wl small{display:block;font-size:14px}.wl b{font-size:19px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{flex:none;background:#1c0746;border:1px solid var(--ln);border-radius:14px;padding:9px 14px;font-weight:800;font-size:17px}
+.mq{display:flex;margin:6px 16px 12px;border-radius:16px;overflow:hidden;background:#1c0746;border:1px solid var(--ln);align-items:stretch}
+.mq .mi{width:66px;flex:none;display:grid;place-items:center;font-size:24px;background:#5b0fff}
+.mq .mt{flex:1;overflow:hidden;white-space:nowrap;padding:18px 0;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.mq .mt span{display:inline-block;padding-left:100%;animation:mqa 14s linear infinite}
+@keyframes mqa{to{transform:translateX(-100%)}}
+.car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 6px;scrollbar-width:none}.car::-webkit-scrollbar{display:none}
+.car>div{flex:0 0 88%;scroll-snap-align:center;border-radius:18px;overflow:hidden;line-height:0;border:1px solid rgba(160,110,255,.35);box-shadow:0 10px 26px rgba(60,10,160,.45);aspect-ratio:600/290;position:relative}
+.car svg,.car img{width:100%;height:100%;display:block;object-fit:cover}
+.sec{text-align:center;font-size:21px;font-weight:700;margin:22px 0 12px}
+.mq3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0 16px}
+.mq3>div{position:relative;background:#16053a;border-radius:16px;padding:18px 4px 14px;text-align:center;font-size:18px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.mq3 .ic{width:76px;height:76px;border-radius:50%;display:grid;place-items:center}
+.mq3 .ic.sq{border-radius:18px}.mq3 svg{width:42px;height:42px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.mq3 i{position:absolute;top:8px;right:8px;font-style:normal;background:#ff7a1a;color:#1a0a00;font-size:12px;font-weight:800;border-radius:99px;min-width:22px;padding:2px 6px}
+.gseg{display:flex;margin:0 16px 16px;border-radius:12px;overflow:hidden}
+.gseg button{flex:1;padding:16px;border:0;font-size:16px;letter-spacing:1px;font-weight:600;background:#d7d3e4;color:#8a85a0}.gseg .on{background:#5b0fff;color:#fff}
+.gp2{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 10px;padding:0 16px}
+.gc{text-align:center;animation:up .45s both}.gc:active{transform:scale(.96)}
+.gc .im{position:relative;aspect-ratio:1/1;border-radius:14px;overflow:hidden;border:1px solid rgba(160,110,255,.35);box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.gc .im svg,.gc .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gc .ct{position:absolute;top:5px;right:5px;min-width:22px;padding:1px 6px;border-radius:8px;background:rgba(0,0,0,.7);font-size:11px;font-weight:800}.gc .ct.hot{background:#ff7a1a;color:#1a0a00}
+.gc .gn{margin-top:8px;font-size:15px;font-weight:600;text-transform:uppercase}
+.nog{text-align:center;font-size:24px;font-weight:700;padding:18px 0 26px}
+.hl{margin:22px 16px 10px;padding:14px;border-radius:20px;background:#000;border:1px solid #2a1260}
+.hl h3{margin:0 0 10px;color:#b44cff;font-size:21px}
+.hl .r{display:flex;gap:12px;align-items:center;padding:14px;border:2.5px solid #8a1cff;border-radius:18px;margin-bottom:10px;font-size:15px}
+.hl .r .e{font-size:30px;flex:none}.hl .r b{color:#ff7a1a;display:block;font-size:19px}
+.tgf{position:fixed;right:16px;bottom:calc(86px + env(safe-area-inset-bottom));z-index:6;width:62px;height:62px;border-radius:50%;border:0;background:#229ed9;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.55)}.tgf svg{width:32px;height:32px;fill:#fff}
+.pg{font-size:26px;font-weight:700;padding:18px 16px 4px}
+.pc{margin:12px 16px;padding:18px;border-radius:22px;background:#16053a;display:flex;gap:16px;align-items:center}
+.pc .big{width:104px;height:104px;border-radius:24px;flex:none;display:grid;place-items:center;font:900 46px Impact,Arial Black,sans-serif;background:radial-gradient(circle at 30% 25%,#b06bff,#4a0fd6 60%,#1a0450);border:2px solid #8f4dff;box-shadow:0 0 22px rgba(143,77,255,.55)}
+.pc small{display:block;color:var(--mu);font-size:15px;letter-spacing:.5px}.pc b{font-size:25px;display:block;line-height:1.2;word-break:break-all}.pc .bal{font-size:23px;font-weight:700}
+.pk{margin:12px 16px;padding:18px;border-radius:22px;background:#16053a}
+.pk>small{display:block;color:var(--mu);font-size:19px;letter-spacing:.5px;margin-bottom:14px}
+.st3{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}.st3 b{display:block;font-size:26px;margin:6px 0 2px}.st3 span{font-size:15px;color:var(--mu);line-height:1.3}.st3 .e{font-size:32px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:26px 6px}
+.it{display:flex;align-items:center;gap:14px;font-size:19px;font-weight:600}.it .e{width:42px;text-align:center;font-size:26px;flex:none}
+.li{display:flex;align-items:center;gap:16px;padding:15px 2px;font-size:20px;font-weight:600}.li .e{width:42px;height:42px;border-radius:50%;background:#2a0f66;display:grid;place-items:center;font-size:21px;flex:none}.li:after{content:"›";margin-left:auto;font-size:30px;color:#3a2a80;font-weight:400}
+.li.red{color:#ff3b3b}.li.red .e{background:#3a0a1a}
+.ver{text-align:center;color:var(--mu);padding:14px 0 10px;font-size:17px}
+.sheet h2{margin-left:0}.sheet ol,.sheet ul{padding-left:20px;line-height:1.7}
+
+.strip{background:linear-gradient(90deg,#ff8a1f,#ff6a00);color:#fff;font:800 12px Arial,sans-serif;letter-spacing:.6px;padding:9px 14px;text-transform:uppercase}
+.ern{margin:14px 16px;padding:18px;border-radius:18px;background:#14083a;border:1px solid #2a1a6b;text-align:center}
+.ern h3{margin:0;color:#ff8a1f;font-size:19px;letter-spacing:1px}.ern small{color:#ff8a1f;letter-spacing:1px;font-weight:700}
+.ern .cd2{display:flex;align-items:center;justify-content:center;gap:12px;margin:8px 0 14px;font-size:22px;font-weight:800;color:#fff}.ern .cd2 b{color:#ff8a1f;font-size:22px}
+.hw{display:flex;justify-content:space-between;align-items:center;background:#fff;color:#444;border-radius:12px;padding:14px 10px;margin:6px 0 16px}.hw div{flex:1;font-size:11px}.hw i{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 6px;border-radius:50%;background:#1e9bf0;font-style:normal;font-size:26px}.hw em{color:#2ecc8f;font-style:normal}
+.gd{position:fixed;inset:0;z-index:99;background:rgba(0,0,0,.6);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;animation:up .3s both}
+.gd svg{width:150px;height:150px;margin-bottom:-14px;filter:drop-shadow(0 6px 10px #000a)}
+.gd .gb{width:calc(100% - 32px);max-width:440px;background:#fff;color:#1b1d2e;border-radius:6px;padding:20px 18px;margin-bottom:90px}
+.gd .gb p{margin:0 0 22px;font-size:17px;line-height:1.4}.gd .gb div{display:flex;justify-content:space-between;align-items:center}
+.gd button{border:0;background:none;font-weight:800;color:#777;letter-spacing:.8px;padding:12px 16px}.gd button.nx{background:#5a14ff;color:#fff;border-radius:6px;padding:14px 34px}
+
+.wl2{position:fixed;inset:0;z-index:120;overflow:auto;background:radial-gradient(circle at 50% 18%,#4b14a8,#12052e 55%,#07021a);color:#fff;display:flex;flex-direction:column;align-items:center;padding:24px 20px 28px;animation:up .5s both}
+.wl2 .lg2{width:230px;height:230px;margin-top:6px}
+.wl2 h1{margin:0;font:900 italic 44px Impact,Arial Black,sans-serif;letter-spacing:1px;background:linear-gradient(90deg,#fff,#c9a2ff 60%,#ff8a1f);-webkit-background-clip:text;color:transparent}
+.wl2 .tg2{font:900 italic 30px Impact,Arial Black,sans-serif;text-align:center;line-height:1.1;margin:10px 0 22px;color:#e9dcff;letter-spacing:1px}.wl2 .tg2 b{color:#ff8a1f}
+.wl2 .fb{width:100%;max-width:430px;display:flex;align-items:center;gap:12px;margin:0 0 14px;padding:14px 16px;border-radius:40px;border:2px solid #7b3dff;background:linear-gradient(90deg,#4b17c4,#a14dff);font:800 15px Arial,sans-serif;letter-spacing:.6px;text-align:left;color:#fff;box-shadow:0 0 18px #7b3dff80}
+.wl2 .fb span{font-size:28px}.wl2 .fb em{margin-left:auto;font-style:normal;font-size:20px}
+.wl2 .fx{width:120px;height:120px;margin:4px 0 -10px}.wl2 .go{width:100%;max-width:430px;border:0;border-radius:14px;padding:16px;font:900 17px Arial,sans-serif;letter-spacing:1.5px;background:#ff8a1f;color:#1a0b00}
+.hr{margin:10px 16px;padding:14px;border-radius:16px;background:#14083a;border:1px solid #2a1a6b;display:flex;gap:12px;align-items:center}.hr .tg{font:800 11px Arial;letter-spacing:.8px;padding:6px 10px;border-radius:8px;background:#2a1a6b;color:#ffb36b}.hr .tg.w{background:#12a974;color:#fff}.hr b{display:block;font-size:14px}.hr .mu{font-size:11.5px;margin-top:2px}.hr .pz{margin-left:auto;text-align:right;font-weight:800;color:#ff8a1f}
 </style></head><body>
 <div id="app"></div><nav id="nav" style="display:none"></nav><div id="toast"></div><div id="sheet"></div><div id="fab"></div><div id="splash"><div class="logo">🔥</div><h1>FF Arena</h1><p>Compete · Win · Repeat</p></div>
 
@@ -147,7 +221,7 @@ if(!D){const t=Date.now(),h=36e5;D={users:{},matches:{},joins:{},players:{}};
  [["Solo Full Map #1001","Full Map","Solo",48,"50 Diamonds",8,2],["CS 1v1 Round 01","CS 1v1","Solo",2,"Elite Pass",0,5],["LW 1v1 Showdown","LW 1v1","Solo",2,"Sponsor gift",0,9],["Duo Full Map #1002","Full Map","Duo",48,"100 Diamonds",5,26]]
  .forEach((a,i)=>{D.matches["demo"+i]={title:a[0],game:a[1],type:a[2],slots:a[3],prize:a[4],perKill:a[5]?String(a[5]):"",time:t+a[6]*h,map:"Bermuda",status:"upcoming",joined:0}});
  D.players.a={name:"ShadowKing",wins:7};D.players.b={name:"NightFury",wins:5};D.players.c={name:"BlazeOP",wins:3}}
-D.notices=D.notices||{};D.settings=D.settings||{};if(!Object.keys(D.notices).length)D.notices.n0={title:"Welcome to FF Arena",text:"Join a match, get the room ID and play fair.",at:Date.now()};
+D.notices=D.notices||{};D.settings=D.settings||{};D.refs=D.refs||{};D.points=D.points||{};if(!Object.keys(D.notices).length)D.notices.n0={title:"Welcome to FF Arena",text:"Join a match, get the room ID and play fair.",at:Date.now()};
 const L=[],save=()=>{try{localStorage.setItem("ffa",JSON.stringify(D))}catch(e){}L.slice().forEach(f=>f())};
 let uid=ls0("ffa_uid"),cb=null;function ls0(k){try{return localStorage.getItem(k)||null}catch(e){return null}}
 const user=()=>uid&&D.users[uid]?{uid,email:D.users[uid].email}:null;
@@ -203,13 +277,13 @@ const ICON={home:'<path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1
 function render(){
  const nav=$("#nav");
  if(!me){nav.style.display="none";return app.innerHTML=`<div class="login"><div class="logo">🔥</div><h1>FF Arena</h1><p class="mu">Free Fire custom matches. Free entry, real rooms.</p><br>
- <div class="seg"><button class="${idType=='email'?'on':''}" onclick="idType='email';render()">Email</button><button class="${idType=='phone'?'on':''}" onclick="idType='phone';render()">Phone number</button></div><input id="em" type="${idType=='phone'?'tel':'email'}" inputmode="${idType=='phone'?'numeric':'email'}" placeholder="${idType=='phone'?'10-digit mobile number':'Email'}" autocomplete="username"><input id="pw" type="password" placeholder="Password (min 6)" autocomplete="current-password"><div class="mu sm" style="text-align:right;margin:0 4px 6px" onclick="const p=$('#pw');p.type=p.type=='password'?'text':'password'">Show / hide password</div>
+ <div class="seg"><button class="${idType=='email'?'on':''}" onclick="idType='email';render()">Email</button><button class="${idType=='phone'?'on':''}" onclick="idType='phone';render()">Phone number</button></div><input id="em" type="${idType=='phone'?'tel':'email'}" inputmode="${idType=='phone'?'numeric':'email'}" placeholder="${idType=='phone'?'10-digit mobile number':'Email'}" autocomplete="username"><input id="pw" type="password" placeholder="Password (min 6)" autocomplete="current-password">${mode=="reg"?'<input id="rf" placeholder="Referral code (optional)" autocomplete="off">':""}<div class="mu sm" style="text-align:right;margin:0 4px 6px" onclick="const p=$('#pw');p.type=p.type=='password'?'text':'password'">Show / hide password</div>
  <button class="btn" onclick="authGo()">${mode=="login"?"Login":"Create account"}</button>
  <button class="btn g" onclick="mode=mode=='login'?'reg':'login';render()">${mode=="login"?"New here? Register":"Have an account? Login"}</button></div>`}
  nav.style.display="flex";
- const it=[["home","Home"],["mine","Matches"],["board","Ranks"],["me","Profile"]];if(isAdmin())it.push(["admin","Admin"]);
+ const it=[["earn","Earn"],["home","Play"],["board","Ranks"],["me","Account"]];if(isAdmin())it.push(["admin","Admin"]);
  nav.innerHTML=it.map(([k,l])=>`<button class="${view==k?"on":""}" onclick="view='${k}';game=null;render();scrollTo(0,0)"><svg viewBox="0 0 24 24">${ICON[k]}</svg>${l}</button>`).join("");
- ({home:homeV,mine:mineV,board:boardV,me:meV,admin:adminV})[view]();
+ ({home:homeV,mine:mineV,board:boardV,me:meV,admin:adminV,earn:earnV,hist:histV})[view]();trAll();setTimeout(guideMaybe,400);
 }
 document.addEventListener("keydown",e=>{if(e.key==="Enter"&&!me&&$("#pw"))authGo()});
 function normId(){const v=$("#em").value.trim();
@@ -217,7 +291,7 @@ function normId(){const v=$("#em").value.trim();
  if(!/^\S+@\S+\.\S+$/.test(v))throw Error("Enter a valid email");return v.toLowerCase()}
 const idLabel=e=>/@phone\.ffarena$/.test(e)?"+91 "+e.split("@")[0]:e;
 async function authGo(){
- try{const e=normId(),p=$("#pw").value;if(p.length<6)throw Error("Password needs 6+ characters");mode=="login"?await auth.signInWithEmailAndPassword(e,p):await auth.createUserWithEmailAndPassword(e,p)}catch(x){toast(String(x.message).replace("Firebase: ","").slice(0,70))}
+ try{const e=normId(),p=$("#pw").value,rf0=(($("#rf")||{}).value||"");if(p.length<6)throw Error("Password needs 6+ characters");mode=="login"?await auth.signInWithEmailAndPassword(e,p):(await auth.createUserWithEmailAndPassword(e,p),await saveRef(e,rf0))}catch(x){toast(String(x.message).replace("Firebase: ","").slice(0,70))}
 }
 
 
@@ -274,6 +348,30 @@ function bannerArt(m){_aid++;const t=theme(m.game),ty=(m.type||"Solo").toUpperCa
  ${R.map((r,i)=>`<circle cx="16" cy="${33+i*17}" r="4" fill="${t.a}"/><text x="28" y="${37+i*17}" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#fff">${r}</text>`).join("")}</g>
  ${sparks(t,600,230,40)}${man(t,330,-8,1.05)}</svg>`}
 function gameBanner(g){const p=gImg(g);if(p)return `<img src="${p}"><div class="gl">${esc(g)}<small>${esc((GAMES.find(x=>x[0]==g)||["",""])[1]).toUpperCase()}</small></div>`;return bannerArt({game:g,type:(GAMES.find(x=>x[0]==g)||["",""])[1]})}
+
+// ===== EARN TAB + GUIDE MASCOT (apna "Foxy") =====
+ICON.earn='<circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v10M9.5 9.5h4a1.8 1.8 0 0 1 0 3.5h-3a1.8 1.8 0 0 0 0 3.5h4.3" fill="none" stroke="currentColor" stroke-width="1.8"/>';
+function earnV(){var n=userName();
+ app.innerHTML=`<div class="tb"><div class="wl" style="text-align:left;margin-left:6px"><b style="font-size:24px">Earn</b></div><div class="pill" onclick="shareApp()">⤴ Share</div></div>`+carHtml()+
+ `<div class="ern"><h3>REFER MORE, PLAY MORE</h3><div class="mu sm" style="margin:6px 0 14px">Dosto ko FF Arena par bulao. Free entry, real rooms.</div><small>YOUR REFERRAL CODE</small>
+ <div class="cd2"><span>${esc(n)}</span><b onclick="cpy('${esc(n)}')" style="cursor:pointer">⧉</b></div>
+ <div class="hw"><div><i>📝</i>User Registers</div><em>➜</em><div><i style="background:#1e9bf0">🎮</i>Joins A Match</div><em>➜</em><div><i>🎁</i>Plays Together</div></div>
+ <div class="mu sm" style="margin:-4px 0 14px">Friends joined with your code: <b id="rc" style="color:#ff8a1f;font-size:16px">0</b></div><button class="btn" onclick="shareApp()">REFER NOW</button></div>`+tgFab();startCar();refWatch()}
+const FOX='<svg viewBox="0 0 200 200"><path d="M30 40 L70 78 L40 118Z" fill="#ff8a1f"/><path d="M170 40 L130 78 L160 118Z" fill="#ff8a1f"/><ellipse cx="100" cy="120" rx="68" ry="60" fill="#ff8a1f"/><path d="M40 125 Q100 200 160 125 Q100 150 40 125Z" fill="#fff"/><circle cx="76" cy="108" r="9" fill="#14083a"/><circle cx="124" cy="108" r="9" fill="#14083a"/><circle cx="79" cy="105" r="3" fill="#fff"/><circle cx="127" cy="105" r="3" fill="#fff"/><ellipse cx="100" cy="134" rx="9" ry="6" fill="#14083a"/><path d="M92 146 Q100 154 108 146" stroke="#14083a" stroke-width="3" fill="none"/></svg>';
+const GD={home:["Hi, I am Foxy! Welcome to FF Arena.","Pick a game mode below, then tap JOIN on a match.","Room ID and password show up after you join. Play fair!"],earn:["You are in the Earn section.","Share your referral code and play with friends. Tap REFER NOW."],me:["This is your account.","Save your Free Fire name in My Profile so your wins are counted."]};
+let gi=0,gv="";
+function guideMaybe(){if(game||!GD[view]||ls("g_"+view)||document.querySelector(".gd"))return;gv=view;gi=0;guideShow()}
+function guideShow(){var a=GD[gv];$("#sheet").innerHTML=`<div class="gd">${FOX}<div class="gb"><p>${a[gi]}</p><div><button onclick="guideEnd()">SKIP</button><button class="nx" onclick="gi++;gi>=GD[gv].length?guideEnd():guideShow()">${gi==a.length-1?"DONE":"NEXT"}</button></div></div></div>`}
+function guideEnd(){ls("g_"+gv,"1");$("#sheet").innerHTML=""}
+
+// ===== MATCH HISTORY + LANGUAGE (EN/HI) =====
+function histV(){var s=myStats(),f=String(ls("ffname")||"").trim().toLowerCase(),L=matches.filter(function(m){return joins[m.id]}).sort(function(a,b){return b.time-a.time});
+ app.innerHTML=`<div class="tb"><div class="av2" onclick="view='me';render();scrollTo(0,0)">‹</div><div class="wl"><b>Match History</b></div><div class="pill">${L.length}</div></div><div class="pk" style="margin:12px 16px"><div class="st3"><div><b>${s.joined}</b><span>Joined</span></div><div><b>${s.played}</b><span>Played</span></div><div><b>${s.wins}</b><span>Won</span></div></div></div>`+
+ (L.length?L.map(function(m){var w=m.status=="results"&&f&&String(m.result||"").trim().toLowerCase()==f,t=w?"WON":m.status=="results"?"PLAYED":m.status=="ongoing"?"LIVE":"JOINED";
+  return `<div class="hr"><span class="tg ${w?"w":""}">${t}</span><div><b>${esc(m.title)}</b><div class="mu">${esc(m.game)} · ${new Date(m.time).toLocaleString([],{dateStyle:"medium",timeStyle:"short"})}</div></div><div class="pz">🏆 ${esc(m.prize||"-")}</div></div>`}).join(""):'<div class="empty" style="text-align:center;margin:40px 0;opacity:.7">Abhi koi match join nahi kiya.</div>')+tgFab()}
+const HI={"Earn":"कमाई","Play":"खेलें","Ranks":"रैंक","Account":"अकाउंट","Admin":"एडमिन","My Matches":"मेरे मैच","Ongoing":"चालू","Upcoming":"आने वाले","Completed":"पूरे हुए","Esports Games":"ई-स्पोर्ट्स गेम्स","TOURNAMENT":"टूर्नामेंट","SOLO":"सोलो","Welcome Back,":"स्वागत है,","PRIZE POOL":"प्राइज पूल","PER KILL":"प्रति किल","ENTRY FEE":"एंट्री फीस","FREE":"फ्री","TYPE":"टाइप","VERSION":"वर्ज़न","MAP":"मैप","JOIN":"जॉइन करें","JOINED ✓":"जॉइन हो गया ✓","FULL":"फुल","upcoming":"आने वाले","ongoing":"चालू","results":"नतीजे","REFER NOW":"अभी रेफर करें","YOUR REFERRAL CODE":"आपका रेफरल कोड","REFER MORE, PLAY MORE":"ज़्यादा बुलाओ, ज़्यादा खेलो","Me":"मैं","Account Actions":"अकाउंट एक्शन","Settings":"सेटिंग्स","My Profile":"मेरी प्रोफ़ाइल","My Statistics Card":"मेरे आँकड़े","My Statistics":"मेरे आँकड़े","My Rewards":"मेरे इनाम","My Referrals":"मेरे रेफरल","Announcement":"घोषणा","Platform Information Card":"प्लेटफ़ॉर्म जानकारी","Top Players":"टॉप खिलाड़ी","Leaderboard":"लीडरबोर्ड","App Tutorial":"ऐप ट्यूटोरियल","About us":"हमारे बारे में","Terms & Conditions":"नियम और शर्तें","Customer Support":"कस्टमर सपोर्ट","Share App":"ऐप शेयर करें","Change Language":"भाषा बदलें","Logout":"लॉगआउट","Match History":"मैच हिस्ट्री","Close":"बंद करें","Joined":"जॉइन","Played":"खेले","Won":"जीते","Support":"सपोर्ट","Username":"यूज़रनेम","Matches Played":"खेले गए मैच","Matches Won":"जीते मैच","Share":"शेयर","Upcoming Joined":"आने वाले जॉइन"};
+function trAll(){if(ls("lang")!="hi")return;document.querySelectorAll("#app,#nav,#sheet,#wl2").forEach(function(r){var w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT),n,a=[];while(n=w.nextNode())a.push(n);a.forEach(function(n){var t=n.nodeValue.replace(/\s+/g," ").trim(),h=HI[t]||HI[t.replace(/^[^A-Za-z]+/,"")];if(h)n.nodeValue=n.nodeValue.replace(t.replace(/^[^A-Za-z]+/,"")||t,h)})})}
+function langSheet(){sheet("Change Language / भाषा",`<button class="btn" onclick="ls('lang','en');closeS();render()">English</button><button class="btn" style="margin-top:8px" onclick="ls('lang','hi');closeS();render()">हिन्दी</button>`)}
 function hdr(){const n=(ls("ffname")||me.email).trim();return `<div class="top"><div><div class="mu sm">Welcome back</div><h1>${esc(n.split("@")[0])}</h1>${isAdmin()?'<span class="chip f">👑 Owner</span>':""}</div><div class="row" style="gap:10px"><div class="bell" onclick="supportSheet()">🎧</div><div class="bell" onclick="showNotices()">🔔${notices.some(x=>x.at>+ls("seen"))?"<i></i>":""}</div><div class="av">${esc(n[0].toUpperCase())}</div></div></div>`}
 function nextMatch(){return matches.filter(m=>m.status=="upcoming"&&m.time>Date.now()).sort((a,b)=>a.time-b.time)[0]}
 const ic=g=>/Head/.test(g)?"🎯":/Full|BR/.test(g)?"🗺️":/LW/.test(g)?"🐺":/Squad|4v4/.test(g)?"👥":/Sunday/.test(g)?"⭐":"⚔️";
@@ -298,13 +396,13 @@ function gameV(){
 function card(m){
  const j=joins[m.id],full=(m.joined||0)>=m.slots,left=Math.max(0,m.slots-(m.joined||0)),pc=Math.min(100,((m.joined||0)/m.slots)*100),code="#"+String(m.id).replace(/\W/g,"").slice(-5).toUpperCase();
  const pic=m.img||gImg(m.game),ban=pic?`<img class="ph" src="${esc(pic)}" onerror="this.outerHTML=bannerArt(matches.find(x=>x.id=='${m.id}'))"><div class="gl">${esc((m.type||"Solo"))} ${esc(m.game)}<small>TOURNAMENT</small></div>`:bannerArt(m);
- return `<div class="mc"><div class="ban">${ban}${m.status=="ongoing"?'<span class="live">● LIVE</span>':""}</div><div class="mb">
+ return `<div class="mc"><div class="ban">${ban}${m.status=="ongoing"?'<span class="live">● LIVE</span>':""}</div><div class="strip">${esc(m.type||"Solo")} &nbsp;·&nbsp; ${{upcoming:"FREE ENTRY - ROOM ID AFTER JOIN",ongoing:"MATCH LIVE NOW - ROOM SHARED",results:"MATCH FINISHED - VIEW RESULTS"}[m.status]||""}</div><div class="mb">
  <div class="hd"><div class="lg">🔥</div><div><b>${esc(m.title)} | ${code}</b><div class="d">${new Date(m.time).toLocaleString([], {dateStyle:"medium",timeStyle:"short"})}</div></div></div>
  <div class="st"><div><span>PRIZE POOL</span><b>🏆 ${esc(m.prize||"-")}</b></div><div><span>PER KILL</span><b>💀 ${esc(m.perKill||"-")}</b></div><div><span>ENTRY FEE</span><b class="fr">FREE</b></div></div>
  <div class="st"><div><span>TYPE</span><b>${esc(m.type)}</b></div><div><span>VERSION</span><b>${esc(m.version||"TPP")}</b></div><div><span>MAP</span><b>${esc(m.map)}</b></div></div>
  <div class="jr"><div><div class="pb"><i style="width:${pc}%"></i></div><div class="sp" style="${full?"":"color:#6a6f88"}">${full?"No spots left! Match is full.":"Only "+left+" spots left · "+(m.joined||0)+"/"+m.slots}</div></div>
  ${m.status=="upcoming"?(j?'<button class="jb on" disabled>JOINED ✓</button>':`<button class="jb ${full?"d":""}" ${full?"disabled":""} onclick="joinSheet('${m.id}')">${full?"FULL":"JOIN"}</button>`):""}</div>
- <details class="rules"><summary>📜 Rules · ${esc(m.game)}</summary><ul>${(m.rules?m.rules.split("\n").filter(Boolean):defRules(m.game)).map(r=>"<li>"+esc(r)+"</li>").join("")}</ul></details>
+ ${m.status=="results"&&m.video?`<button class="btn" style="margin-top:12px" onclick="openExt(decodeURIComponent('${encodeURIComponent(m.video)}'))">▶ WATCH MATCH</button>`:""}<details class="rules"><summary>📜 Rules · ${esc(m.game)}</summary><ul>${(m.rules?m.rules.split("\n").filter(Boolean):defRules(m.game)).map(r=>"<li>"+esc(r)+"</li>").join("")}</ul></details>
  ${j&&m.status!="results"?`<div class="room"><div class="sm mu">Room ID</div><code>${esc(m.roomId||"Shared before start")}</code>${m.roomId?`<button class="cp" onclick="cpy(decodeURIComponent('${encodeURIComponent(m.roomId)}'))">Copy</button>`:""}<div class="sm mu" style="margin-top:6px">Password</div><code>${esc(m.roomPass||"-")}</code>${m.roomPass?`<button class="cp" onclick="cpy(decodeURIComponent('${encodeURIComponent(m.roomPass)}'))">Copy</button>`:""}
   <button class="btn" onclick="openFF()">Open Free Fire</button></div>`:""}
  ${m.status=="results"?`<div class="win">🏆 Winner: <b>${esc(m.result||"Coming soon")}</b></div>`:""}</div></div>`;
@@ -342,10 +440,16 @@ async function viewPlayers(id){const s=await db.collection("joins").where("match
  $("#sheet").innerHTML=`<div class="sheet" onclick="if(event.target==this)closeS()"><div><h2 style="margin:0 0 8px">Players (${s.docs.length})</h2>${s.docs.map(d=>{const j=d.data();return `<div class="card" style="margin:8px 0">${(j.team||[{n:j.ffName,u:j.ffUid}]).map(p=>`<div>${esc(p.n)} <span class="mu sm">UID ${esc(p.u)}</span></div>`).join("")}</div>`}).join("")||'<p class="mu">No players yet.</p>'}<button class="btn g" onclick="closeS()">Close</button></div></div>`}
 async function postNotice(){const t=$("#nt").value.trim(),x=$("#nx").value.trim();if(!t)return toast("Enter a title");await db.collection("notices").add({title:t,text:x,at:Date.now()});toast("Announcement posted")}
 async function saveSupport(){await db.collection("settings").doc("support").set({wa:$("#sw").value.replace(/\D/g,""),tg:$("#st").value.trim()});toast("Support saved")}
-async function boardV(){
- app.innerHTML=`<div class="top"><h1>Leaderboard</h1></div><div class="empty">Loading…</div>`;
- try{const s=await db.collection("players").orderBy("wins","desc").limit(20).get();
- app.innerHTML=`<div class="top"><h1>Leaderboard</h1></div>${s.docs.filter(d=>(d.data().wins||0)>0).map((d,i)=>`<div class="card rk"><div class="n">${["🥇","🥈","🥉"][i]||i+1}</div><b style="flex:1">${esc(d.data().name)}</b><span class="chip">${d.data().wins||0} wins</span></div>`).join("")||'<div class="empty">No results yet.</div>'}`}catch(e){toast("Could not load")}
+function wkStart(){var d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7));return d.getTime()}
+function ptsCalc(wk){var f=String(ls("ffname")||"").trim().toLowerCase(),t=0,w0=wkStart();matches.forEach(function(m){if(!joins[m.id])return;if(wk&&(m.time<w0||m.time>=w0+6048e5))return;t+=5;if(m.status=="results"){t+=10;if(f&&String(m.result||"").trim().toLowerCase()==f)t+=50}});return t}
+function badge(p){return p>=500?"👑 Legend":p>=200?"🔥 Pro":p>=50?"⚔️ Fighter":"🌱 Rookie"}
+async function syncPts(){try{var a=ptsCalc(0),b=ptsCalc(1),sg=a+"|"+b+"|"+userName()+"|"+wkStart();if(ls("ptsig")==sg)return;ls("ptsig",sg);await db.collection("points").doc(slug(me.email)).set({name:userName(),pts:a,wpts:b,wk:wkStart()})}catch(e){}}
+let btab="wk";
+async function boardV(){var F=btab=="wk"?"wpts":"pts",mine=ptsCalc(btab=="wk"?1:0);await syncPts();
+ var head=`<div class="tb"><div class="wl" style="text-align:left;margin-left:6px"><b style="font-size:24px">Leaderboard</b></div></div><div class="gseg" style="margin:6px 16px 4px"><button class="${btab=="wk"?"on":""}" onclick="btab='wk';render()">This Week</button><button class="${btab=="all"?"on":""}" onclick="btab='all';render()">All Time</button></div><div class="ern" style="margin-top:12px"><small>Your points</small><div style="font:900 40px Impact,Arial Black,sans-serif;color:#fff;margin:4px 0">${mine}</div><div style="font-weight:800;color:#ffb36b">${badge(ptsCalc(0))}</div><div class="mu sm" style="margin-top:8px">Join +5 · Play +10 · Win +50. Points free hain, kharide ya nikaale nahi jaate.</div></div>`;
+ app.innerHTML=head+'<div class="empty" style="text-align:center;opacity:.7;margin:20px">Loading…</div>';
+ try{var q=await db.collection("points").orderBy(F,"desc").limit(30).get(),w0=wkStart(),L=q.docs.map(function(d){return d.data()}).filter(function(x){return(x[F]||0)>0&&(btab!="wk"||x.wk==w0)});
+  app.innerHTML=head+(L.length?L.map(function(x,i){return `<div class="hr"><span class="tg">${["🥇","🥈","🥉"][i]||i+1}</span><div><b>${esc(x.name)}</b><div class="mu">${badge(x.pts||0)}</div></div><div class="pz">${x[F]} pts</div></div>`}).join(""):'<div class="empty" style="text-align:center;opacity:.7;margin:30px">Abhi koi points nahi. Match join karo!</div>')+tgFab()}catch(e){toast("Could not load")}
 }
 function meV(){
  app.innerHTML=hdr()+`<div class="card"><div class="mu sm">Login ID</div><div>${esc(idLabel(me.email))}</div></div>
@@ -361,7 +465,8 @@ function adminV(){
  app.innerHTML=`<div class="top"><h1>Admin</h1></div><div class="card"><b>Create match</b>
  <div class="lb">Title</div><input id="t" placeholder="Title"><div class="lb">Game mode</div><select id="g">${GAMES.map(g=>`<option>${g[0]}</option>`).join("")}</select><div class="lb">Start date & time</div><input id="tm" type="datetime-local">
  <div class="lb">Prize</div><input id="pz" placeholder="Prize (sponsor gift / in-game reward)"><div class="lb">Per kill reward</div><input id="pk" placeholder="Per kill reward (optional)"><div class="lb">Total slots</div><input id="sl" type="number" placeholder="Slots">
- <div class="lb">Team type</div><select id="ty"><option>Solo</option><option>Duo</option><option>Squad</option></select><div class="lb">Map</div><input id="mp" value="Bermuda"><div class="lb">Version</div><select id="vs"><option>TPP</option><option>FPP</option></select><div class="lb">Banner photo (optional - khali chhodo to game ki photo / auto poster lagega)</div><button class="btn g" onclick="pickNew()">📷 Gallery se photo chuno</button><img id="nprv" class="prv" style="display:none"><input id="im" placeholder="ya photo ka link (optional)"><div class="lb">Rules</div><textarea id="rl" placeholder="Rules (one per line, optional)"></textarea><button class="btn" onclick="mk()">Create match</button></div>
+ <div class="lb">Team type</div><select id="ty"><option>Solo</option><option>Duo</option><option>Squad</option></select><div class="lb">Map</div><input id="mp" value="Bermuda"><div class="lb">Version</div><select id="vs"><option>TPP</option><option>FPP</option></select><div class="lb">Banner photo (optional - khali chhodo to game ki photo / auto poster lagega)</div><button class="btn g" onclick="pickNew()">📷 Gallery se photo chuno</button><img id="nprv" class="prv" style="display:none"><input id="im" placeholder="ya photo ka link (optional)"><input id="vd" placeholder="Match video link - YouTube/Live (optional)"><div class="lb">Rules</div><textarea id="rl" placeholder="Rules (one per line, optional)"></textarea><button class="btn" onclick="mk()">Create match</button></div>
+ <div class="card"><b>Home banners (swipe slides)</b><div class="mu sm">5 tak banner photo lagao. Khali rahe to auto slides dikhengi.</div>${[0,1,2,3,4].map(i=>`<div class="gadm"><div class="th" style="width:84px">${(settings["bn_"+i]||{}).d?`<img src="${settings["bn_"+i].d}">`:""}</div><b>Banner ${i+1}</b><button onclick="setBanner(${i})">📷 Photo</button>${(settings["bn_"+i]||{}).d?`<button class="x" onclick="clearBanner(${i})">✕</button>`:""}</div>`).join("")}</div>
  <div class="card"><b>Game mode photos</b><div class="mu sm">Har mode ki apni photo lagao. Ye home tile, game page aur match banner me dikhegi.</div>${GAMES.map(([g])=>`<div class="gadm"><div class="th">${gImg(g)?`<img src="${gImg(g)}">`:tileArt(g)}</div><b>${g}</b><button onclick="setGameImg('${g}')">📷 Photo</button>${gImg(g)?`<button class="x" onclick="clearGameImg('${g}')">✕</button>`:""}</div>`).join("")}</div>
  <div class="card"><b>Post announcement</b><input id="nt" placeholder="Title"><input id="nx" placeholder="Message"><button class="btn" onclick="postNotice()">Post</button></div>
  <div class="card"><b>Support links</b><input id="sw" placeholder="WhatsApp number with country code" value="${esc((settings.support||{}).wa||"")}"><input id="st" placeholder="Telegram link (https://t.me/...)" value="${esc((settings.support||{}).tg||"")}"><button class="btn" onclick="saveSupport()">Save</button></div><h2>Manage matches</h2>${matches.slice().reverse().map(m=>`<div class="card"><b>${esc(m.title)}</b> <span class="chip">${m.status} · ${m.joined||0}/${m.slots}</span>
@@ -376,5 +481,105 @@ async function win(id,n){n=n.trim();const m=matches.find(x=>x.id==id)||{},old=(m
  if(old)await P.doc(old.toLowerCase()).set({name:old,wins:inc(-1)},{merge:true});if(n)await P.doc(n.toLowerCase()).set({name:n,wins:inc(1)},{merge:true})}
 async function mk(){
  const v=i=>$("#"+i).value;if(!v("t")||!v("tm")||!(+v("sl")>=1))return toast("Fill title, time and slots (1 or more)");
- await db.collection("matches").add({title:v("t"),game:v("g"),time:new Date(v("tm")).getTime(),prize:v("pz"),perKill:v("pk"),slots:+v("sl"),type:v("ty"),map:v("mp"),version:v("vs"),rules:$("#rl").value.trim(),img:newImg||v("im").trim(),status:"upcoming",joined:0});newImg="";toast("Match created")}
+ await db.collection("matches").add({title:v("t"),game:v("g"),time:new Date(v("tm")).getTime(),prize:v("pz"),perKill:v("pk"),slots:+v("sl"),type:v("ty"),map:v("mp"),version:v("vs"),rules:$("#rl").value.trim(),img:newImg||v("im").trim(),video:v("vd").trim(),status:"upcoming",joined:0});newImg="";toast("Match created")}
+
+// ===== CLASHAURA-STYLE PLAY + ACCOUNT SCREENS (apni branding, apni art) =====
+var gtab="tournament";
+var SOLO=["Full Map","BR Survival","CS 1v1","LW 1v1","CS 1v1 Head","LW Head"];
+function userName(){return String(ls("ffname")||me.email.replace(/@phone\.ffarena$/,"")).split("@")[0]}
+function myStats(){var f=String(ls("ffname")||"").trim().toLowerCase();
+ return{joined:Object.keys(joins).length,
+  played:matches.filter(function(m){return joins[m.id]&&m.status=="results"}).length,
+  wins:matches.filter(function(m){return m.status=="results"&&f&&String(m.result||"").trim().toLowerCase()==f}).length,
+  up:matches.filter(function(m){return joins[m.id]&&m.status=="upcoming"}).length}}
+function topBar(){var n=userName();return `<div class="tb"><div class="av2" onclick="view='me';render();scrollTo(0,0)">${esc(n[0].toUpperCase())}</div><div class="wl"><small>Welcome Back,</small><b>${esc(n)}</b></div><div class="pill" onclick="goMine('upcoming')">🏆 ${myStats().wins}</div></div>`}
+function annMq(){var n=notices[0],t=n?(n.title+(n.text?" - "+n.text:"")):"WELCOME TO FF ARENA - FREE ENTRY CUSTOM MATCHES";return `<div class="mq" onclick="showNotices()"><div class="mi">📢</div><div class="mt"><span>${esc(t)}</span></div></div>`}
+function slideArt(i){_aid++;var t=[theme("CS 2v2"),theme("Full Map"),theme("LW 1v1")][i],x=[["FF ARENA","FREE FIRE MATCHES","FREE ENTRY · REAL ROOMS"],["HOW TO","JOIN A MATCH","CLICK HERE ›"],["JOIN OUR","SUPPORT CHAT","WHATSAPP · TELEGRAM"]][i];
+ return `<svg viewBox="0 0 600 290" preserveAspectRatio="xMidYMid slice">${defs(t)}<rect width="600" height="290" fill="url(#bg${_aid})"/><ellipse cx="450" cy="150" rx="210" ry="180" fill="url(#rg${_aid})"/>
+ ${[0,1,2,3,4,5,6,7].map(function(k){return `<path d="M${k*90-60} 290 L${k*90+30} 0" stroke="${t.a}" stroke-opacity=".08" stroke-width="14"/>`}).join("")}
+ <text x="24" y="86" font-family="Impact,Arial Black,sans-serif" font-style="italic" font-weight="900" font-size="58" fill="#fff">${x[0]}</text>
+ <text x="24" y="136" font-family="Impact,Arial Black,sans-serif" font-style="italic" font-weight="900" font-size="${x[1].length>13?32:42}" fill="${t.a}">${x[1]}</text>
+ <g transform="translate(24 166)"><rect width="268" height="40" rx="20" fill="#05010f" fill-opacity=".75" stroke="${t.a}" stroke-width="2"/><text x="134" y="26" text-anchor="middle" font-family="Arial,sans-serif" font-style="italic" font-weight="800" font-size="15" fill="#fff">${x[2]}</text></g>
+ ${sparks(t,600,290,45)}${man(t,350,24,1.1)}</svg>`}
+function carHtml(){var b=[];for(var i=0;i<5;i++){var d=(settings["bn_"+i]||{}).d;if(d)b.push('<div><img src="'+d+'"></div>')}
+ if(!b.length)b=['<div>'+slideArt(0)+'</div>','<div onclick="tutorialSheet()">'+slideArt(1)+'</div>','<div onclick="supportSheet()">'+slideArt(2)+'</div>'];
+ return '<div class="car" id="car">'+b.join("")+'</div>'}
+function startCar(){clearInterval(window._car);if(!document.getElementById("car"))return;window._car=setInterval(function(){var e=document.getElementById("car");if(!e){clearInterval(window._car);return}var w=e.firstElementChild?e.firstElementChild.offsetWidth+12:0,mx=e.scrollWidth-e.clientWidth;e.scrollTo({left:e.scrollLeft+w>mx+4?0:e.scrollLeft+w,behavior:"smooth"})},3500)}
+function myMatchTiles(){var c=function(t){return matches.filter(function(m){return joins[m.id]&&m.status==t}).length};
+ var I={ongoing:'<path d="M20 12a8 8 0 0 0-14-5M4 12a8 8 0 0 0 14 5"/><path d="M6 3v4h4M18 21v-4h-4"/>',upcoming:'<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M9 15h6M13 13l2 2-2 2"/>',results:'<path d="M5 13l4 4 10-10"/>'};
+ return '<div class="mq3">'+[["ongoing","Ongoing","#1d3bff",""],["upcoming","Upcoming","#1224c9"," sq"],["results","Completed","#0a47ff"," sq"]].map(function(a){var n=c(a[0]);return `<div onclick="goMine('${a[0]}')"><div class="ic${a[3]}" style="background:${a[2]}"><svg viewBox="0 0 24 24">${I[a[0]]}</svg></div>${a[1]}${n?"<i>"+n+"</i>":""}</div>`}).join("")+'</div>'}
+function hlHtml(){var r=matches.filter(function(m){return m.status=="results"&&m.result}).slice(-4).reverse();
+ return '<div class="hl"><h3>Highlights 🏆</h3>'+(r.length?r.map(function(m){return `<div class="r"><span class="e">🏆</span><div><b>${esc(m.result)}</b>won ${esc(m.title)}</div></div>`}).join(""):'<div class="r"><span class="e">🎯</span><div><b>No winners yet</b>Join a match and be the first!</div></div>')+'</div>'}
+function tgFab(){return '<button class="tgf" onclick="tgOpen()"><svg viewBox="0 0 24 24"><path d="M21.9 4.1 2.8 11.4c-1.3.5-1.3 1.3-.2 1.6l4.9 1.5 1.9 5.8c.2.6.1.8.7.8.5 0 .7-.2 1-.5l2.4-2.3 4.9 3.6c.9.5 1.5.2 1.7-.8L23 5.6c.3-1.3-.5-1.9-1.1-1.5zM8.4 13.8l9.5-6c.4-.3.8-.1.5.2l-7.9 7.1-.3 3.3z"/></svg></button>'}
+function tgOpen(){var t=(settings.support||{}).tg;if(t)openExt(t);else supportSheet()}
+function homeV(){
+ if(game)return gameV();
+ var list=gtab=="solo"?GAMES.filter(function(g){return SOLO.indexOf(g[0])>-1}):GAMES;
+ app.innerHTML=topBar()+annMq()+carHtml()+'<div class="sec">My Matches</div>'+myMatchTiles()+'<div class="sec">Esports Games</div><div class="gseg"><button class="'+(gtab=="tournament"?"on":"")+'" onclick="gtab=\'tournament\';render()">TOURNAMENT</button><button class="'+(gtab=="solo"?"on":"")+'" onclick="gtab=\'solo\';render()">SOLO</button></div>'
+ +(list.length?'<div class="gp2">'+list.map(function(a){var g=a[0],c=matches.filter(function(m){return m.game==g&&m.status=="upcoming"}).length;return `<div class="gc" onclick="openGame('${g}')"><div class="im">${gImg(g)?`<img src="${gImg(g)}">`:tileArt(g)}<span class="ct ${c?"hot":""}">${c}</span></div><div class="gn">${esc(g)}</div></div>`}).join("")+'</div>':'<div class="nog">No Game Found.</div>')
+ +hlHtml()+tgFab();
+ startCar();
+}
+function myStatSheet(){var s=myStats();sheet("My Statistics",`<div class="st3" style="margin:8px 0"><div><b>${s.joined}</b><span>Joined</span></div><div><b>${s.played}</b><span>Played</span></div><div><b>${s.wins}</b><span>Won</span></div></div><div class="mu sm">Wins are counted when the match winner name equals your Free Fire name (Account → My Profile).</div>`)}
+function rewardsSheet(){var f=String(ls("ffname")||"").trim().toLowerCase(),w=matches.filter(function(m){return m.status=="results"&&f&&String(m.result||"").trim().toLowerCase()==f});
+ sheet("My Rewards",w.length?w.map(function(m){return `<div class="card" style="margin:8px 0"><b>${esc(m.title)}</b><div class="mu sm">Prize: ${esc(m.prize||"-")}</div></div>`}).join(""):'<div class="empty">No rewards yet. Win a match to see it here.</div>')}
+function tutorialSheet(){sheet("App Tutorial",'<ol><li>Login or register.</li><li>Account → My Profile: save your Free Fire name and UID.</li><li>Play tab: pick a game mode.</li><li>Tap <b>JOIN</b> on a match and enter your details.</li><li>Room ID and password appear in Upcoming before the match.</li><li>Open Free Fire, join the room, play fair.</li></ol>')}
+function aboutSheet(){sheet("About us","<p>FF Arena hosts free Free Fire custom matches. Entry is free. No deposits, no withdrawals, no money is taken.</p><p class='mu sm'>Not affiliated with Garena or Free Fire.</p>")}
+function termsSheet(){sheet("Terms & Conditions","<ul><li>Use your real Free Fire name and UID.</li><li>Hacks, teaming or glitches = disqualification.</li><li>Rewards are sponsor gifts decided by the owner.</li><li>Join the room on time. Late players may be removed.</li><li>The owner's decision is final.</li></ul>")}
+function sheet(t,h){$("#sheet").innerHTML=`<div class="sheet" onclick="if(event.target==this)closeS()"><div><h2 style="margin:0 0 8px">${t}</h2>${h}<button class="btn g" onclick="closeS()">Close</button></div></div>`}
+function profileSheet(){$("#sheet").innerHTML=`<div class="sheet" onclick="if(event.target==this)closeS()"><div><h2 style="margin:0 0 8px">My Profile</h2><div class="mu sm">Login ID</div><div>${esc(idLabel(me.email))}</div>
+ <div class="mu sm" style="margin-top:12px">Your Free Fire details</div><input id="pn" placeholder="Free Fire name" value="${esc(ls("ffname"))}"><input id="pu" placeholder="Free Fire UID" value="${esc(ls("ffuid"))}">
+ <button class="btn" onclick="ls('ffname',$('#pn').value.trim());ls('ffuid',$('#pu').value.trim());toast('Saved');closeS();render()">Save</button>
+ <div class="mu sm" style="margin-top:12px">Change password</div><input id="cp0" type="password" placeholder="Current password"><input id="cp1" type="password" placeholder="New password (6+ characters)"><button class="btn g" onclick="changePw()">Update password</button><button class="btn g" onclick="closeS()">Close</button></div></div>`}
+function shareApp(){var t="Join free Free Fire custom matches on FF Arena! My referral code: "+userName();if(navigator.share)navigator.share({title:"FF Arena",text:t}).catch(function(){});else cpy(t)}
+function meV(){var s=myStats(),n=userName();
+ app.innerHTML=`<div class="pg">Me</div>
+ <div class="pc"><div class="big">${esc(n[0].toUpperCase())}</div><div><small>Username</small><b>${esc(n)}</b><small style="margin-top:8px">Matches joined</small><div class="bal">🎮 ${s.joined}</div></div></div>
+ <div class="pk"><small>Account Actions</small><div class="st3"><div><div class="e">🎮</div><b>${s.played}</b><span>Matches<br>Played</span></div><div><div class="e">🏆</div><b>${s.wins}</b><span>Matches<br>Won</span></div><div><div class="e">📅</div><b>${s.up}</b><span>Upcoming<br>Joined</span></div></div></div>
+ <div class="pk"><small>Settings</small><div class="li" onclick="profileSheet()" style="padding-top:2px"><span class="e">👤</span>My Profile</div></div>
+ <div class="pk"><small>My Statistics Card</small><div class="g2">
+  <div class="it" onclick="goMine('upcoming')"><span class="e">🎮</span>My Matches</div><div class="it" onclick="supportSheet()"><span class="e">🎧</span>Support</div>
+  <div class="it" onclick="myStatSheet()"><span class="e">📊</span>My Statistics</div><div class="it" onclick="rewardsSheet()"><span class="e">🎁</span>My Rewards</div>
+  <div class="it" onclick="shareApp()"><span class="e">👥</span>My Referrals</div><div class="it" onclick="showNotices()"><span class="e">🚩</span>Announcement</div></div></div>
+ <div class="pk"><small>Platform Information Card</small>
+  <div class="li" onclick="view='board';render();scrollTo(0,0)"><span class="e">⭐</span>Top Players</div>
+  <div class="li" onclick="view='board';render();scrollTo(0,0)"><span class="e">📈</span>Leaderboard</div>
+  <div class="li" onclick="tutorialSheet()"><span class="e">❓</span>App Tutorial</div>
+  <div class="li" onclick="aboutSheet()"><span class="e">ℹ️</span>About us</div>
+  <div class="li" onclick="termsSheet()"><span class="e">📋</span>Terms &amp; Conditions</div>
+  <div class="li" onclick="supportSheet()"><span class="e">🎧</span>Customer Support</div>
+  <div class="li" onclick="shareApp()"><span class="e">🔗</span>Share App</div>
+  <div class="li" onclick="view='hist';render();scrollTo(0,0)"><span class="e">🧾</span>Match History</div>
+  <div class="li" onclick="langSheet()"><span class="e">🌐</span>Change Language</div>
+  <div class="li red" onclick="auth.signOut()"><span class="e">⏻</span>Logout</div></div>
+ <div class="ver">Version : 5</div>
+ ${window.LOCAL?'<div class="card sm mu">Demo mode: matches aur accounts sirf is phone me save hain. Sabko dikhane ke liye Firebase config daalo.</div>':""}`+tgFab();
+}
+// admin: home banners (swipe slides)
+function setBanner(i){pickImg(800,387,function(d){db.collection("settings").doc("bn_"+i).set({d:d}).then(function(){toast("Banner "+(i+1)+" saved")})})}
+function clearBanner(i){db.collection("settings").doc("bn_"+i).delete().then(function(){toast("Banner removed")})}
+
+// ===== WELCOME SCREEN (pehli baar app khulne par) =====
+function showWelcome(){var d=document.createElement("div");d.className="wl2";d.id="wl2";
+ d.innerHTML=`<svg class="lg2" viewBox="0 0 230 230"><defs><linearGradient id="wg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b57bff"/><stop offset="1" stop-color="#4b17c4"/></linearGradient><filter id="wf"><feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#a14dff"/></filter></defs>
+ <g filter="url(#wf)"><path d="M115 14 L196 44 V112 Q196 170 115 214 Q34 170 34 112 V44Z" fill="#0b0420" stroke="url(#wg)" stroke-width="6"/><path d="M115 30 L180 54 V112 Q180 158 115 196 Q50 158 50 112 V54Z" fill="none" stroke="#a14dff" stroke-opacity=".5" stroke-width="2"/>
+ <text x="115" y="108" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-style="italic" font-weight="900" font-size="52" fill="#fff">FA</text>
+ <rect x="68" y="128" width="94" height="42" rx="21" fill="url(#wg)"/><rect x="86" y="144" width="20" height="6" rx="3" fill="#0b0420"/><rect x="93" y="137" width="6" height="20" rx="3" fill="#0b0420"/><circle cx="132" cy="140" r="5" fill="#ffd23f"/><circle cx="144" cy="152" r="5" fill="#ff4d8d"/></g>
+ ${[[24,60],[206,90],[40,170],[196,176],[110,6],[16,120]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="3" fill="#c9a2ff" opacity=".7"/>`).join("")}</svg>
+ <h1>FF ARENA</h1><div class="tg2">ULTIMATE PLAY<br><b>FAIR PLAY</b></div>
+ <button class="fb" onclick="wlGo()"><span>🎮</span>FREE ENTRY<br>CUSTOM MATCHES<em>➤</em></button>
+ <button class="fb" onclick="wlGo();setTimeout(supportSheet,300)"><span>🎧</span>FAST CUSTOMER<br>SUPPORT<em>➤</em></button>
+ <button class="fb" onclick="wlGo()"><span>🏆</span>PLAY FAIR &amp;<br>WIN MATCHES<em>➤</em></button>
+ <div style="flex:1"></div><div class="fx">${FOX}</div><button class="go" onclick="wlGo()">GET STARTED</button>`;
+ document.body.appendChild(d)}
+function wlGo(){ls("wel","1");var e=document.getElementById("wl2");if(e)e.remove()}
+if(!ls("wel"))setTimeout(showWelcome,900);
+
+// ===== REFERRAL COUNT =====
+async function saveRef(e,c0){try{const c=String(c0||"").trim().toLowerCase();if(c&&c!=e.split("@")[0].toLowerCase())await db.collection("refs").doc(slug(e)).set({code:c,at:Date.now()})}catch(x){}}
+function refWatch(){try{if(window._rf)window._rf();window._rf=db.collection("refs").where("code","==",userName().toLowerCase()).onSnapshot(function(q){var e=$("#rc");if(e)e.textContent=q.docs.length})}catch(x){}}
+// ===== FULL HINDI (har screen, sheet, popup) =====
+Object.assign(HI,{"FREE ENTRY":"फ्री एंट्री","CUSTOM MATCHES":"कस्टम मैच","FAST CUSTOMER":"फास्ट कस्टमर","SUPPORT":"सपोर्ट","PLAY FAIR &":"फेयर खेलो और","WIN MATCHES":"मैच जीतो","ULTIMATE PLAY":"अल्टीमेट प्ले","FAIR PLAY":"फेयर प्ले","GET STARTED":"शुरू करें","SKIP":"छोड़ें","NEXT":"आगे","DONE":"पूरा","Hi, I am Foxy! Welcome to FF Arena.":"हाय, मैं फॉक्सी हूँ! FF Arena में स्वागत है।","Pick a game mode below, then tap JOIN on a match.":"नीचे से गेम मोड चुनो, फिर मैच पर JOIN दबाओ।","Room ID and password show up after you join. Play fair!":"जॉइन करने के बाद रूम ID और पासवर्ड दिखेंगे। फेयर खेलो!","You are in the Earn section.":"आप Earn सेक्शन में हैं।","Share your referral code and play with friends. Tap REFER NOW.":"अपना रेफरल कोड शेयर करो और दोस्तों के साथ खेलो।","This is your account.":"ये आपका अकाउंट है।","Save your Free Fire name in My Profile so your wins are counted.":"My Profile में अपना Free Fire नाम सेव करो ताकि जीत गिनी जाए।","Create match":"मैच बनाओ","Manage matches":"मैच मैनेज करो","Post announcement":"घोषणा डालो","Support links":"सपोर्ट लिंक","Game mode photos":"गेम मोड फोटो","Save":"सेव","Room ID":"रूम ID","Password":"पासवर्ड","Open Free Fire":"Free Fire खोलो","Copy":"कॉपी","No Game Found.":"कोई गेम नहीं मिला।","Highlights":"हाइलाइट्स","No winners yet":"अभी कोई विजेता नहीं","Friends joined with your code":"आपके कोड से जुड़े दोस्त","Login":"लॉगिन","Register":"रजिस्टर","Create account":"अकाउंट बनाओ","Email":"ईमेल","Phone number":"फ़ोन नंबर","Matches":"मैच","Played ":"खेले","Notifications":"सूचनाएँ","Rules":"नियम","Winner":"विजेता","WATCH MATCH":"मैच देखो","Share App":"ऐप शेयर करें"});
+(function(){var busy=0,tm;function run(){busy=1;try{trAll()}catch(e){}busy=0}new MutationObserver(function(){if(busy||ls("lang")!="hi")return;clearTimeout(tm);tm=setTimeout(run,60)}).observe(document.body,{childList:true,subtree:true})})();
+Object.assign(HI,{"This Week":"इस हफ्ते","All Time":"कुल","Your points":"आपके पॉइंट्स","Loading…":"लोड हो रहा है…","Leaderboard":"लीडरबोर्ड"});
 </script></body></html>
