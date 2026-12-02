@@ -1,0 +1,143 @@
+FF ARENA - POORI FILES
+
+Folder 1: 1_UPLOAD_KARO  (3 files) -> GitHub me Add file > Upload files se upload karo
+          index.html, package.json, capacitor.config.json
+Folder 2: 2_COPY_PASTE_KARO (1 file) -> upload nahi karna.
+          GitHub me .github/workflows/build.yml kholo > Edit > text paste karo > Commit
+Folder 3: 3_BACKUP_FULL_PROJECT -> sirf backup. Isme sab kuch asli folder ke saath hai.
+
+Owner/Admin email: amankaranytff@gmail.com
+(pehli baar app me Register karo, phir Admin tab milega)
+Uske baad: GitHub > Actions > hari build > Artifacts > FF-Arena-APK download.
+
+--- UPDATE (naya index.html) ---
+Naya index.html dono folders (1_UPLOAD_KARO aur 3_BACKUP_FULL_PROJECT) me daal diya hai.
+GitHub me: ffarena repo > Add file > Upload files > 1_UPLOAD_KARO wali index.html > Commit changes.
+Phir Actions > sabse upar wali hari build > Artifacts se naya APK.
+Token kabhi screenshot ya chat me mat bhejna.
+
+--- UPDATE 2 (Wallet) ---
+Account tab me "My Wallet" card + transaction history.
+Admin tab me sabse neeche "Wallet credit / debit": player ka login ID + amount daalo.
+User khud paise add nahi kar sakta, sirf admin prize credit karta hai.
+Bahar pay karne ke baad "Paid out" se balance ghata do.
+Sirf 1_UPLOAD_KARO wali index.html dobara upload karni hai.
+
+--- UPDATE 3 (Add Money) ---
+Admin tab me "Payment UPI ID" me apni UPI ID save karo.
+Player: Wallet > Add Money > UPI app se pay > 12-digit UTR daalo > Submit.
+Admin tab me "Add money requests": bank/UPI app me UTR aur amount match karke hi Approve karo.
+
+--- UPDATE 4 (Entry fee) ---
+Admin > Create match me "Entry fee (₹)" daalo (0 = free).
+Player join karte waqt wallet se fee katti hai. Balance kam ho to Add Money dikhta hai.
+Match delete karne par sabki fee wapas wallet me jati hai.
+
+--- UPDATE 5 (Prize payout) ---
+Create match me "Winner cash prize" aur "Per kill reward" (number, jaise 5) daalo.
+Match ke baad Admin > Manage matches > "Pay prize to wallet": har player ke kills daalo, Pay dabao.
+Winner ka naam match ke "Winner name" se milta hai. Ek join ko do baar pay nahi hota.
+
+--- UPDATE 6 (Withdrawal request) ---
+Player: Wallet > Withdraw > amount (min 50) + UPI ID. Amount hold ho jata hai.
+Admin approve/reject abhi baki hai (option 6).
+
+--- UPDATE 7 (Admin withdrawal) ---
+Admin tab > "Withdrawal requests": UPI se paise bhejo, phir Paid dabao. Reject karne par paise wallet me wapas.
+
+--- UPDATE 8 (Wallet History) ---
+Wallet > "View all" ya Account > "Wallet History": summary + All / Money in / Money out filter.
+
+--- UPDATE 9 (KYC + TDS) ---
+Withdraw se pehle PAN KYC zaroori. Admin tab > KYC requests: Verify/Reject. Admin tab > TDS rate (default 30%) CA se confirm karo.
+Withdrawal me TDS kat kar "Bhejo" amount admin ko dikhta hai.
+
+--- UPDATE 10 (Security) ---
+4_FIREBASE_RULES folder: firestore.rules + SETUP_PADHO.txt. Index.html bhi update (wallet IDs). Naya index.html upload karna zaroori.
+
+--- UPDATE 11 ---
+Forgot password (email ID), 18+ checkbox register par, Admin > Block/Unblock user, Admin > Sab wallets, wallet ke Hindi shabd.
+rules file bhi update hai (4_FIREBASE_RULES): naya rules dobara Publish karo.
+
+--- UPDATE 12 (Bug fixes) ---
+Security + logic bugs fix. Naya index.html upload karo aur naya firestore.rules dobara Publish karo.
+
+--- UPDATE 13 ---
+Support sheet me ab Support email + "Email Support" button hai (default: admin email). Admin tab > Support links me alag email bhi set kar sakte ho.
+
+--- FIX (index.html adhuri thi) ---
+Root wali index.html kat gayi thi; ab poori file se badal di hai (1_UPLOAD_KARO wali jaisi hi).
+GitHub par sirf 1_UPLOAD_KARO/index.html (ya ye root wali, dono same) upload karo.
+firebaseConfig me abhi YOUR_KEY wale placeholder hain - asli 4 values daalo, warna app demo mode me chalega.
+
+--- UPDATE 14 (Bug fixes) ---
+1) Match delete refund ab har player ki apni di hui fee wapas karta hai (match ki current fee nahi).
+2) Join band ho chuka ho (ongoing/results) to saaf message aata hai, "permission denied" nahi.
+Sirf index.html dobara upload karo.
+
+--- UPDATE 15 (Legal pages) ---
+Account tab me 3 naye option: Privacy Policy, Fair Play & Disclaimer (Garena se koi taalluq nahi), Grievance / Shikayat (support email se).
+Sirf index.html dobara upload karo. Lawyer se in pages ka text ek baar check karwa lena.
+
+--- UPDATE 16 (Bug fixes) ---
+1) Add Money: UTR pehle kisi aur ne use kiya ho to saaf message (pehle "permission denied" aata tha).
+2) Winner name me "/" ho to ab crash nahi hota.
+3) Match create me galat time daalne par message aata hai.
+Sirf index.html dobara upload karo.
+
+--- UPDATE 17 (UPI + QR) ---
+Add Money screen me aapka QR code aur UPI ID (sameer64340-1@okicici, Sameer Kewat) default set hai. Admin tab me UPI badlo to QR chhup jata hai (galat QR na dikhe) aur sirf UPI ID + "UPI app se pay karo" button dikhta hai.
+Amount chips: 10, 20, 50, 100, 200, 500.
+Sirf index.html dobara upload karo.
+
+--- UPDATE 18 (Naye features) ---
+1) Har upcoming match card par "Starts in 2h 15m" countdown.
+2) Har upcoming match par "Share match" button (WhatsApp etc. me match details + aapka referral code).
+Sirf index.html dobara upload karo.
+
+--- UPDATE 19 (10 naye features) ---
+Players: 1) Match reminder (15 min pehle notification, Account me ON/OFF) 2) My Stats page (Account > My Stats)
+3) Favourite games (tile par star + FAVOURITE tab) 4) Search + sort (game page, My matches) 5) Dark/Light theme (Play ke top ka button ya Account)
+6) Daily check-in (roz +2 se +14 leaderboard points, paise nahi) 7) Countdown ab live update hota hai.
+Admin: 8) Dashboard (Admin tab ke upar) 9) Match copy (Manage matches > Copy match) 10) CSV export (players + har match) 11) Bulk announcement (sab ko ya sirf ek match ke players ko).
+GitHub: 1_UPLOAD_KARO ki 3 files upload karo + 2_COPY_PASTE_KARO ka build.yml .github/workflows/build.yml me paste karo. Firebase rules badalne ki zarurat nahi.
+Phone notification naye APK me hi aayega (plugin package.json me jud gaya); install par permission poochhega.
+Check-in points phone me save hote hain; app data clear karne par streak reset hoti hai.
+
+--- UPDATE 19b ---
+Ranks aur Match History me search box. Admin tab me "Player search" (naam/UID/email/mobile se: wallet, KYC, Block/Unblock). Hindi me placeholders bhi. Account page ka overflow fix, check-in me date peeche karne par rok.
+
+--- UPDATE 12 (v1.1.0) ---
+Account tab me "Share FF Arena" button + app version.
+Internet na ho to upar laal banner aata hai.
+App start na ho to error screen (Reload / Reset app data) aati hai.
+Puraane phone WebView me blank screen ka fix (?? operator hataya).
+Sirf 1_UPLOAD_KARO wali index.html aur package.json upload karo.
+
+--- UPDATE 13 (v1.2.0 - AMAN FF ARENA) ---
+Naam: AMAN FF ARENA. Naya icon (icon.png + icon_fg.png) - ye 2 files bhi upload karni hain.
+GitHub par 1_UPLOAD_KARO ki 5 files upload karo: index.html, package.json, capacitor.config.json, icon.png, icon_fg.png.
+build.yml dobara paste karo (2_COPY_PASTE_KARO) - isme naya icon lagta hai.
+Naya: naya naam + icon, tap vibration, offline banner, version label, blank-screen fix, error screen.
+Purana APK uninstall karke naya install karo (naam/icon update ke liye).
+
+--- ICON UPDATE ---
+Icon ab BROTHERS wali DP hai. 1_UPLOAD_KARO ki icon.png + icon_fg.png upload karo aur build.yml dobara paste karo (background color badla hai).
+
+--- ICON (SIRF build.yml) ---
+BROTHERS icon ab build.yml ke andar hi hai. icon.png upload karna zaroori nahi.
+Sirf 2_COPY_PASTE_KARO ka text GitHub .github/workflows/build.yml me paste karo (purana sab hatao), Commit, phir Actions se naya APK.
+Check: build.yml me "Brothers icon (self-contained)" likha hona chahiye.
+
+--- UPDATE 20 (Sab kuch real) ---
+1) Demo mode ke nakli matches aur nakli winners (ShadowKing etc.) hata diye.
+2) "Free entry" ki jagah sahi wording (free aur paid dono matches hain). Free match par hi "FREE entry" dikhta hai.
+3) Default UPI ID sameer64340-1@okicici (owner ne confirm ki) + Google Pay QR (owner ka bheja, decode karke match kiya). Admin tab > Payment UPI ID se badal sakte ho; badalne par QR chhup jata hai.
+Ab bhi zaroori: index.html me firebaseConfig ke 4 asli values daalo.
+
+--- UPDATE 21 (Bug fixes) ---
+1) firestore.rules: myWid() galat tha (rules me replace() regex hota hai, '.' sab characters badal deta tha) -> paid join, withdrawal, KYC, leaderboard points "permission denied" de sakte the. Ab '[@.]' se theek hai.
+2) firestore.rules: naye user (jiska wallet abhi bana nahi) ko paid match join karne par ab "Wallet me paise kam hain" aayega, "permission denied" nahi.
+3) index.html: winner name sirf "." ya "__x__" ho to crash nahi hota; referral code copy me ' wale naam se button nahi tootta.
+Karna kya hai: naya firestore.rules Firebase > Firestore > Rules me paste karke Publish karo + 1_UPLOAD_KARO/index.html GitHub par dobara upload karo.
+Abhi bhi zaroori: index.html me firebaseConfig ke 4 asli values (YOUR_KEY wale placeholder).
