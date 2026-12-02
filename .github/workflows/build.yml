@@ -35,6 +35,9 @@ jobs:
             convert fg.png -resize ${b}x${b} $R/mipmap-$n/ic_launcher_foreground.png
           done
           echo '<?xml version="1.0" encoding="utf-8"?><resources><color name="ic_launcher_background">#0a0b12</color></resources>' > $R/values/ic_launcher_background.xml
+      - name: Notification permissions
+        continue-on-error: true
+        run: sed -i 's#</manifest>#<uses-permission android:name="android.permission.POST_NOTIFICATIONS"/><uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32"/></manifest>#' android/app/src/main/AndroidManifest.xml
       - name: Dark status bar
         continue-on-error: true
         run: sed -i 's|<style name="AppTheme.NoActionBar"[^>]*>|&<item name="android:statusBarColor">#0a0b12</item><item name="android:navigationBarColor">#0a0b12</item>|' android/app/src/main/res/values/styles.xml
