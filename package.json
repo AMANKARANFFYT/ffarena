@@ -1,6 +1,6 @@
 {
-  "name": "ff-arena",
-  "version": "1.0.0",
+  "name": "aman-ff-arena",
+  "version": "1.2.0",
   "private": true,
   "dependencies": {
     "@capacitor/app-launcher": "^6.0.0",
