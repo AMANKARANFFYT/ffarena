@@ -1,0 +1,145 @@
+rules_version = '2';
+// FF Arena - Firestore Security Rules
+// Firebase Console > Firestore Database > Rules me poora paste karo > Publish.
+// ADMIN_EMAIL badalna ho to neeche isAdmin() me badlo (index.html wala same email).
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function isAdmin() { return signedIn() && request.auth.token.email.lower() == "amankaranytff@gmail.com"; }
+    function myEmail() { return request.auth.token.email.lower(); }
+    // email -> doc id (app ke wid() jaisa): @ aur . ko _ banao.
+    // NOTE: rules ka replace() regex hota hai, isliye '[@.]' (sirf '.' likhne se SAB characters _ ban jaate the).
+    function myWid() { return myEmail().replace('[@.]', '_'); }
+    function notBlocked() { return !exists(/databases/$(database)/documents/blocked/$(myWid())); }
+    function walletPath(id) { return /databases/$(database)/documents/wallets/$(id); }
+    function matchPath(id) { return /databases/$(database)/documents/matches/$(id); }
+
+    // ---------- MATCHES ----------
+    match /matches/{id} {
+      allow read: if signedIn();
+      allow create, delete: if isAdmin();
+      // user sirf apna join karte waqt "joined" +1 kar sakta hai (join doc ke saath)
+      allow update: if isAdmin() || (
+        signedIn()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['joined'])
+        && request.resource.data.joined == resource.data.joined + 1
+        && request.resource.data.joined <= resource.data.slots
+        && !exists(/databases/$(database)/documents/joins/$(id + '_' + request.auth.uid))
+        && existsAfter(/databases/$(database)/documents/joins/$(id + '_' + request.auth.uid))
+      );
+    }
+
+    // ---------- JOINS (entry fee wallet se katna zaroori) ----------
+    match /joins/{jid} {
+      allow read: if isAdmin() || (signedIn() && resource.data.uid == request.auth.uid);
+      allow create: if signedIn() && notBlocked()
+        && jid == request.resource.data.matchId + '_' + request.auth.uid
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.email == myEmail()
+        && !('paid' in request.resource.data)
+        && get(matchPath(request.resource.data.matchId)).data.status == 'upcoming'
+        && (
+          get(matchPath(request.resource.data.matchId)).data.get('fee', 0) == 0
+          || (
+            math.abs(getAfter(walletPath(myWid())).data.bal -
+              (get(walletPath(myWid())).data.bal - get(matchPath(request.resource.data.matchId)).data.fee)) < 0.01
+            && getAfter(walletPath(myWid())).data.bal >= 0
+          )
+        );
+      allow update, delete: if isAdmin();
+    }
+
+    // ---------- WALLET (user sirf apna balance GHATA sakta hai, badha nahi) ----------
+    match /wallets/{id} {
+      allow read: if isAdmin() || (signedIn() && (id == myWid() || resource.data.email == myEmail()));
+      allow create, delete: if isAdmin();
+      allow update: if isAdmin() || (
+        signedIn() && id == myWid()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['bal', 'at'])
+        && request.resource.data.bal < resource.data.bal
+        && request.resource.data.bal >= 0
+      );
+    }
+
+    // ---------- TRANSACTIONS (user sirf minus entry bana sakta hai) ----------
+    match /txns/{id} {
+      allow read: if isAdmin() || (signedIn() && resource.data.email == myEmail());
+      allow create: if isAdmin() || (signedIn() && request.resource.data.email == myEmail() && request.resource.data.amt < 0);
+      allow update, delete: if isAdmin();
+    }
+
+    // ---------- ADD MONEY REQUESTS (doc id = UTR, isliye ek UTR sirf ek baar) ----------
+    match /deposits/{id} {
+      allow read: if isAdmin() || (signedIn() && resource.data.email == myEmail());
+      allow create: if signedIn() && notBlocked()
+        && id == 'utr_' + request.resource.data.utr
+        && request.resource.data.email == myEmail()
+        && request.resource.data.status == 'pending'
+        && request.resource.data.amt >= 10 && request.resource.data.amt <= 100000
+        && request.resource.data.utr.matches('^[0-9]{12}$');
+      allow update, delete: if isAdmin();
+    }
+
+    // ---------- WITHDRAWALS (balance ke saath hi katna zaroori + KYC verified) ----------
+    match /withdrawals/{id} {
+      allow read: if isAdmin() || (signedIn() && resource.data.email == myEmail());
+      allow create: if signedIn() && notBlocked()
+        && request.resource.data.email == myEmail()
+        && request.resource.data.status == 'pending'
+        && request.resource.data.amt >= 50 && request.resource.data.amt <= 100000
+        && id.matches('^w[0-9a-z]+$')
+        && request.resource.data.upi.matches('^[A-Za-z0-9._-]{2,}@[A-Za-z]{2,}$')
+        && get(/databases/$(database)/documents/kyc/$(myWid())).data.status == 'verified'
+        && math.abs(getAfter(walletPath(myWid())).data.bal - (get(walletPath(myWid())).data.bal - request.resource.data.amt)) < 0.01
+        && getAfter(walletPath(myWid())).data.bal >= 0;
+      allow update, delete: if isAdmin();
+    }
+
+    // ---------- KYC ----------
+    match /kyc/{id} {
+      allow read: if isAdmin() || (signedIn() && resource.data.email == myEmail());
+      allow create: if signedIn() && id == myWid()
+        && request.resource.data.email == myEmail()
+        && request.resource.data.status == 'pending'
+        && request.resource.data.pan.matches('^[A-Z]{5}[0-9]{4}[A-Z]$');
+      allow update: if isAdmin() || (
+        signedIn() && id == myWid()
+        && resource.data.status != 'verified'
+        && request.resource.data.status == 'pending'
+        && request.resource.data.email == myEmail()
+        && request.resource.data.pan.matches('^[A-Z]{5}[0-9]{4}[A-Z]$')
+      );
+      allow delete: if isAdmin();
+    }
+
+    // ---------- BLOCKED USERS ----------
+    match /blocked/{id} {
+      allow read: if isAdmin() || (signedIn() && resource.data.email == myEmail());
+      allow write: if isAdmin();
+    }
+
+    // ---------- LEADERBOARD / REFERRAL ----------
+    match /points/{id} {
+      allow read: if signedIn();
+      allow write: if signedIn() && id == myWid()
+        && request.resource.data.keys().hasOnly(['name', 'pts', 'wpts', 'wk']);
+    }
+    match /refs/{id} {
+      allow read: if signedIn();
+      allow create: if signedIn() && id == myWid();
+      allow update, delete: if false;
+    }
+    match /players/{id} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    // ---------- ADMIN CONTENT ----------
+    match /notices/{id} { allow read: if signedIn(); allow write: if isAdmin(); }
+    match /settings/{id} { allow read: if signedIn(); allow write: if isAdmin(); }
+
+    // baaki sab band
+    match /{document=**} { allow read, write: if false; }
+  }
+}

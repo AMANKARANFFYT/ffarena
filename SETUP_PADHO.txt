@@ -1,0 +1,28 @@
+FIREBASE SETUP (ek baar)
+
+1. console.firebase.google.com > Add project > "ff-arena".
+2. Build > Authentication > Get started > Email/Password ON.
+   (Mobile number login bhi isi se chalta hai.)
+3. Build > Firestore Database > Create database (production mode).
+4. Firestore > Rules tab > firestore.rules ka poora text paste karo > Publish.
+   Agar syntax error aaye to screenshot bhejna, main theek kar dunga.
+5. Project settings (gear) > Your apps > Web (</>) > app register > "firebaseConfig" copy karo.
+6. index.html me firebaseConfig ke 4 values (apiKey, authDomain, projectId, appId) badlo,
+   GitHub pe upload karo, nayi APK banao.
+7. SABSE PEHLE APP ME ADMIN EMAIL (amankaranytff@gmail.com) SE REGISTER KARO.
+   Koi aur pehle us email se register kar le to wo admin ban jayega.
+8. Firebase Console > Authentication > Settings > User actions me
+   "Email enumeration protection" ON rakho.
+
+Rules ye zabardasti karte hain:
+- Paid match join: wallet se fee katna zaroori (ek hi write me).
+- Withdrawal: KYC verified + balance ek saath katna zaroori.
+- User apna balance badha nahi sakta, sirf ghata sakta hai. Credit sirf admin kar sakta hai.
+- Ek UTR sirf ek baar use hota hai.
+- Admin ke alawa koi match/notice/settings/KYC verify/approve nahi kar sakta.
+
+Jo rules se nahi roka ja sakta (isliye admin ko dhyan rakhna):
+- Leaderboard ke points phone se calculate hote hain; koi chahe to apne points badha sakta hai
+  (paise par asar nahi).
+- Prize amount admin khud daalta hai (Pay prize button).
+- Add Money / Withdrawal me bank/UPI app me amount aur UTR hamesha khud match karo.
